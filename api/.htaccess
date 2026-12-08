@@ -1,0 +1,30 @@
+# ================================================================
+# MS Gates UK — API .htaccess (Apache / LiteSpeed)
+# ================================================================
+
+# Block direct access to .env and hidden files
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+# Block direct access to library files
+<FilesMatch "\.(inc|log|json)$">
+    Require all denied
+</FilesMatch>
+
+# Block access to the _lib/ and cache/ directories completely
+RedirectMatch 403 ^/api/_lib/.*$
+RedirectMatch 403 ^/api/cache/.*$
+
+# Disable directory listing
+Options -Indexes
+
+# Security headers (defensive defaults)
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Enforce UTF-8 on PHP output by default
+AddDefaultCharset UTF-8

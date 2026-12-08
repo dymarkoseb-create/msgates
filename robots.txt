@@ -1,0 +1,25 @@
+# robots.txt for MS Gates UK
+# https://msgates.co.uk/
+
+User-agent: *
+Allow: /
+
+# Internal / non-indexable paths
+Disallow: /thank-you/
+Disallow: /api/
+
+# AI crawlers — explicitly allowed for visibility in AI search
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# Sitemap location
+Sitemap: https://msgates.co.uk/sitemap.xml

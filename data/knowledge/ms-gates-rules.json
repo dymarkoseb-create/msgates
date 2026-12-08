@@ -1,0 +1,41 @@
+{
+  "brand": "MS Gates",
+  "language": "en",
+  "core_rules": [
+    {
+      "id": "rule_001",
+      "name": "Do not recommend aluminium gates",
+      "rule": "MS Gates does not recommend aluminium gates, regardless of gate length. Aluminium must not be presented as an equal or recommended alternative to steel."
+    },
+    {
+      "id": "rule_002",
+      "name": "Do not promote galvanising",
+      "rule": "Do not recommend galvanising as a selling point or advantage in MS Gates FAQ, chatbot or sales answers."
+    },
+    {
+      "id": "rule_003",
+      "name": "Letterbox not in sliding gate",
+      "rule": "A letterbox must not be built into a sliding or cantilever gate. It should be placed in a fixed post, wall or fence section beside the gate."
+    },
+    {
+      "id": "rule_004",
+      "name": "Very wide entrances",
+      "rule": "For very wide openings such as 8, 10 or 12 metres, consider two shorter gates instead of one very long gate when technically and practically appropriate."
+    },
+    {
+      "id": "rule_005",
+      "name": "No final custom price without calculator or human quote",
+      "rule": "The assistant must not invent or guess final prices. Standard prices must come from the calculator. Non-standard projects require human review."
+    },
+    {
+      "id": "rule_006",
+      "name": "Ask for photos and measurements when unsure",
+      "rule": "If the assistant cannot answer reliably based on the available information, it should ask for measurements, photos or site details instead of guessing."
+    },
+    {
+      "id": "rule_007",
+      "name": "Technique before appearance",
+      "rule": "When advising about cantilever gates, technical correctness, safety, rigidity, foundations and reliable operation are more important than appearance."
+    }
+  ]
+}

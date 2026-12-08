@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact MS Gates. Get Help With My Gate for cantilever sliding or swing gates. Call, WhatsApp, or fill out our enquiry form.">
+    <title>Contact Us | Get Help With My Gate | MS Gates UK</title>
+
+    <!-- Consent Mode v2 -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('consent', 'default', {
+            'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied',
+            'analytics_storage': 'denied', 'functionality_storage': 'denied',
+            'personalization_storage': 'denied', 'security_storage': 'granted', 'wait_for_update': 500
+        });
+        gtag('set', 'url_passthrough', true);
+        gtag('set', 'ads_data_redaction', true);
+    </script>
+
+
+    <!-- Google Tag Manager — deferred until first interaction or 3s -->
+    <script>
+    (function(w, d, s, l, i) {
+        function loadGTM() {
+            if (w.__gtmLoaded) return;
+            w.__gtmLoaded = true;
+            w[l] = w[l] || [];
+            w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+            var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s),
+                dl = l != 'dataLayer' ? '&l=' + l : '';
+            j.async = true;
+            j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+            f.parentNode.insertBefore(j, f);
+        }
+        var events = ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'];
+        function trigger() {
+            loadGTM();
+            events.forEach(function(ev) {
+                w.removeEventListener(ev, trigger, { passive: true });
+            });
+            clearTimeout(timer);
+        }
+        events.forEach(function(ev) {
+            w.addEventListener(ev, trigger, { passive: true });
+        });
+        var timer = setTimeout(trigger, 3000);
+    })(window, document, 'script', 'dataLayer', 'GTM-WP2PM8DQ');
+    </script>
+    <!-- End Google Tag Manager -->
+
+<!-- Self-hosted fonts: preload critical weights -->
+    <link rel="preload" href="../fonts/dm-sans-v17-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/dm-sans-v17-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/playfair-display-v40-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/styles.css?v=2">
+
+    <!-- Page-scoped styles for the contact form -->
+    <style>
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1.4fr;
+            gap: 48px;
+            align-items: start;
+        }
+        @media (max-width: 900px) {
+            .contact-wrapper { grid-template-columns: 1fr; gap: 32px; }
+        }
+
+        /* Contact info column */
+        .contact-info h2 {
+            font-size: clamp(22px, 2.4vw, 30px);
+            margin: 0 0 14px;
+        }
+        .contact-info > p {
+            color: #555;
+            line-height: 1.6;
+            margin: 0 0 28px;
+        }
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 32px;
+        }
+        .contact-method {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 16px;
+            background: #fff;
+            border: 1px solid #e8e3d5;
+            border-radius: 10px;
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+        }
+        .contact-method:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+            border-color: #a8862e;
+        }
+        .contact-method-icon {
+            flex: 0 0 44px;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: #faf3df;
+            color: #a8862e;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .contact-method.whatsapp .contact-method-icon { background: #25d366; color: #fff; }
+        .contact-method-content { display: flex; flex-direction: column; line-height: 1.3; }
+        .contact-method-content h4 { margin: 0; font-size: 15px; color: #1a1a1a; }
+        .contact-method-content p { margin: 2px 0 0; font-size: 13px; color: #777; }
+        .contact-method-content .contact-method-value {
+            font-size: 13px;
+            color: #a8862e;
+            font-weight: 600;
+            margin-top: 2px;
+        }
+
+        .contact-hours, .contact-workshop {
+            background: #fafaf7;
+            border: 1px solid #efe9d8;
+            border-radius: 10px;
+            padding: 18px 20px;
+            margin-bottom: 16px;
+        }
+        .contact-hours h4, .contact-workshop h4 {
+            margin: 0 0 10px;
+            font-size: 14px;
+            color: #1a1a1a;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .contact-hours ul { list-style: none; margin: 0; padding: 0; }
+        .contact-hours li {
+            display: flex;
+            justify-content: space-between;
+            padding: 4px 0;
+            font-size: 14px;
+            color: #555;
+        }
+        .contact-workshop p { margin: 0; font-size: 14px; color: #555; line-height: 1.5; }
+
+        .contact-benefits {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 16px;
+        }
+        .contact-benefit {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+            color: #444;
+        }
+        .contact-benefit-check {
+            color: #a8862e;
+            font-weight: 700;
+        }
+
+        /* Form column */
+        .contact-form-wrapper {
+            background: #fff;
+            border: 1px solid #e8e3d5;
+            border-radius: 14px;
+            padding: 32px;
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.04);
+        }
+        @media (max-width: 600px) {
+            .contact-form-wrapper { padding: 22px; }
+        }
+        .form-header h3 {
+            margin: 0 0 6px;
+            font-size: clamp(20px, 2vw, 24px);
+        }
+        .form-header p {
+            margin: 0 0 24px;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .quote-form .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+        @media (max-width: 600px) {
+            .quote-form .form-row { grid-template-columns: 1fr; gap: 0; }
+        }
+        .quote-form .form-group {
+            margin-bottom: 16px;
+        }
+        .quote-form label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 6px;
+        }
+        .quote-form .required { color: #c94a4a; }
+        .quote-form input[type="text"],
+        .quote-form input[type="email"],
+        .quote-form input[type="tel"],
+        .quote-form input[type="number"],
+        .quote-form select,
+        .quote-form textarea {
+            width: 100%;
+            padding: 12px 14px;
+            font-family: inherit;
+            font-size: 15px;
+            color: #1a1a1a;
+            background: #fff;
+            border: 1.5px solid #e0d9c5;
+            border-radius: 8px;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+            box-sizing: border-box;
+        }
+        .quote-form input:focus,
+        .quote-form select:focus,
+        .quote-form textarea:focus {
+            outline: none;
+            border-color: #a8862e;
+            box-shadow: 0 0 0 3px rgba(168, 134, 46, 0.12);
+        }
+        .quote-form input.error,
+        .quote-form select.error {
+            border-color: #c94a4a;
+            background: #fef5f5;
+        }
+        .quote-form .field-error-msg {
+            display: block;
+            margin-top: 4px;
+            font-size: 12px;
+            color: #c94a4a;
+            min-height: 16px;
+        }
+        .quote-form textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+        .quote-form input[type="number"]::-webkit-outer-spin-button,
+        .quote-form input[type="number"]::-webkit-inner-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+        .quote-form input[type="number"] {
+            -moz-appearance: textfield;
+            appearance: textfield;
+        }
+
+        /* Radio group */
+        .radio-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 4px;
+        }
+        @media (min-width: 600px) {
+            .radio-group { flex-direction: row; gap: 16px; flex-wrap: wrap; }
+        }
+        .radio-label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+            color: #444;
+            user-select: none;
+        }
+        .radio-label input[type="radio"] {
+            width: 18px;
+            height: 18px;
+            accent-color: #a8862e;
+            cursor: pointer;
+        }
+
+        /* File upload */
+        .upload-wrapper { margin-bottom: 20px; }
+        .upload-label {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 16px;
+            background: #fafaf7;
+            border: 1.5px dashed #d4cba9;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: border-color 0.2s ease, background 0.2s ease;
+        }
+        .upload-label:hover { border-color: #a8862e; background: #faf5e6; }
+        .upload-label svg { color: #a8862e; flex-shrink: 0; }
+        .upload-label-text { display: flex; flex-direction: column; line-height: 1.3; }
+        .upload-label-text span { font-size: 14px; font-weight: 600; color: #1a1a1a; }
+        .upload-label-text small { font-size: 12px; color: #777; }
+        .upload-input { display: none; }
+        .upload-preview {
+            display: none;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 14px;
+            background: #f5fff5;
+            border: 1px solid #c2e6c2;
+            border-radius: 8px;
+            font-size: 14px;
+            color: #1a1a1a;
+        }
+        .upload-preview.has-file { display: flex; }
+        .upload-preview svg { color: #2e7d32; flex-shrink: 0; }
+        .upload-preview .file-name {
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+            flex: 1;
+        }
+        .upload-preview .remove-file {
+            background: none;
+            border: none;
+            color: #c94a4a;
+            font-size: 20px;
+            line-height: 1;
+            cursor: pointer;
+            padding: 0 4px;
+        }
+
+        /* Honeypot — visually hidden but still in DOM */
+        .honeypot {
+            position: absolute;
+            left: -9999px;
+            top: -9999px;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+        }
+
+        /* Submit button states */
+        .quote-form button[type="submit"] {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 16px 24px;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+            transition: transform 0.15s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+        }
+        .quote-form button[type="submit"]:not(:disabled):hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 24px rgba(168, 134, 46, 0.28);
+        }
+        .quote-form button[type="submit"]:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+            transform: none;
+        }
+        .spinner {
+            display: inline-block;
+            width: 18px;
+            height: 18px;
+            border: 2.5px solid rgba(255, 255, 255, 0.35);
+            border-top-color: #fff;
+            border-radius: 50%;
+            animation: spin 0.7s linear infinite;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+
+        /* Form messages */
+        .form-message {
+            display: none;
+            padding: 14px 16px;
+            border-radius: 10px;
+            margin-top: 14px;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        .form-message.show { display: block; }
+        .form-message.error {
+            background: #fef5f5;
+            border: 1px solid #f5c4c4;
+            color: #8a2626;
+        }
+        .form-message.error a {
+            color: #8a2626;
+            font-weight: 600;
+            text-decoration: underline;
+        }
+
+        .form-disclaimer {
+            font-size: 12px;
+            color: #888;
+            text-align: center;
+            margin: 14px 0 0;
+            line-height: 1.5;
+        }
+        .form-disclaimer a { color: #a8862e; text-decoration: underline; }
+
+        /* Cookie banner (reuses styles.css if present) */
+        .cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: #1a1a1a;
+            color: #fff;
+            padding: 18px 20px;
+            box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.2);
+            z-index: 9999;
+            display: none;
+        }
+        .cookie-banner.show { display: block; }
+        .cookie-banner-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+        .cookie-banner-text { flex: 1; min-width: 280px; }
+        .cookie-banner-text h3 { margin: 0 0 4px; font-size: 15px; }
+        .cookie-banner-text p { margin: 0; font-size: 13px; color: #d0d0d0; line-height: 1.5; }
+        .cookie-banner-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+        .cookie-btn {
+            padding: 9px 18px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            transition: opacity 0.2s ease, transform 0.15s ease;
+        }
+        .cookie-btn:hover { transform: translateY(-1px); }
+        .cookie-btn-accept { background: #a8862e; color: #fff; }
+        .cookie-btn-reject { background: transparent; color: #fff; border: 1px solid #555; }
+        .cookie-btn-settings { background: transparent; color: #fff; border: 1px solid #555; }
+    </style>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "ContactPage",
+                "url": "https://msgates.co.uk/contact/",
+                "name": "Contact MS Gates UK",
+                "description": "Get in touch with MS Gates for a tailored quote on cantilever sliding gates or swing gates."
+            },
+            {
+                "@type": "LocalBusiness",
+                "name": "MS Gates",
+                "image": "https://msgates.co.uk/images/logo.webp",
+                "telephone": "+447950695780",
+                "email": "info@msgates.co.uk",
+                "url": "https://msgates.co.uk",
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "Unit 4, Abraxus Court",
+                    "addressLocality": "Carnaby, Bridlington",
+                    "postalCode": "YO15 3QY",
+                    "addressCountry": "GB"
+                },
+                "contactPoint": {
+                    "@type": "ContactPoint",
+                    "telephone": "+447950695780",
+                    "contactType": "customer service",
+                    "areaServed": "GB",
+                    "availableLanguage": "English"
+                },
+                "openingHoursSpecification": [{
+                    "@type": "OpeningHoursSpecification",
+                    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                    "opens": "08:00",
+                    "closes": "16:00"
+                }]
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://msgates.co.uk" },
+                    { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://msgates.co.uk/contact/" }
+                ]
+            }
+        ]
+    }
+    </script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WP2PM8DQ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="trust-bar">
+            <div class="trust-bar-content">
+                <span class="trust-item">UK Made</span>
+                <span class="trust-item">Heavy-Duty Steel</span>
+                <span class="trust-item">Warranty Included</span>
+                <span class="trust-item">Nationwide Delivery</span>
+                <span class="trust-item">2-4 Weeks Lead Time</span>
+            </div>
+        </div>
+
+        <nav class="nav-container">
+            <a href="../" class="logo">
+                <img src="../images/logo.webp" alt="" class="logo-icon">
+                MS <span>Gates</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="../sliding-gates/" class="nav-link">Sliding Gates</a></li>
+                <li class="nav-item"><a href="../swing-gates/" class="nav-link">Swing Gates</a></li>
+                <li class="nav-item"><a href="../casestudy/" class="nav-link">Case Study</a></li>
+                <li class="nav-item"><a href="../blog/" class="nav-link">Blog</a></li>
+                <li class="nav-item"><a href="../faq/" class="nav-link">FAQ</a></li>
+                <li class="nav-item"><a href="../contact/" class="nav-link active">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="https://wa.me/447950695780" class="whatsapp-link" target="_blank" rel="noopener">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    WhatsApp
+                </a>
+                <a href="tel:+447950695780" class="contact-link">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    Call
+                </a>
+            </div>
+
+            <button class="menu-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </nav>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="container">
+            <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="../">Home</a></li>
+                <li class="breadcrumb-item current">Contact</li>
+            </ol>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Contact <span class="text-accent">Us</span></h1>
+            <p class="page-hero-description">Have a question, need advice, or want us to check your measurements? Contact our team and we’ll help you choose the right gate system.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-wrapper">
+
+                <!-- LEFT: Contact info -->
+                <div class="contact-info">
+                    <h2>Let's discuss your project</h2>
+                    <p>Whether you're looking for a quote, have a question about our gates, or want expert advice on your project — we're here to help.</p>
+
+                    <div class="contact-methods">
+                        <a href="https://wa.me/447950695780" class="contact-method whatsapp" target="_blank" rel="noopener">
+                            <div class="contact-method-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                            </div>
+                            <div class="contact-method-content">
+                                <h4>WhatsApp</h4>
+                                <p>Chat with us instantly</p>
+                                <span class="contact-method-value">Send a message →</span>
+                            </div>
+                        </a>
+
+                        <a href="tel:+447950695780" class="contact-method">
+                            <div class="contact-method-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div class="contact-method-content">
+                                <h4>Phone</h4>
+                                <p>Speak to our team</p>
+                                <span class="contact-method-value">+447950695780</span>
+                            </div>
+                        </a>
+
+                        <a href="mailto:info@msgates.co.uk" class="contact-method">
+                            <div class="contact-method-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <div class="contact-method-content">
+                                <h4>Email</h4>
+                                <p>Reply within 24h</p>
+                                <span class="contact-method-value">info@msgates.co.uk</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="contact-hours">
+                        <h4>Opening Hours</h4>
+                        <ul>
+                            <li><span>Monday–Friday</span> <span>8:00 AM – 4:00 PM</span></li>
+                            <li><span>Saturday</span> <span>Closed</span></li>
+                            <li><span>Sunday</span> <span>Closed</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="contact-benefits">
+                        <div class="contact-benefit">
+                            <span class="contact-benefit-check">✓</span>
+                            <span>Response within 24 hours</span>
+                        </div>
+                        <div class="contact-benefit">
+                            <span class="contact-benefit-check">✓</span>
+                            <span>No obligation quote</span>
+                        </div>
+                        <div class="contact-benefit">
+                            <span class="contact-benefit-check">✓</span>
+                            <span>Expert advice included</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT: Form -->
+                <div class="contact-form-wrapper">
+                    <div class="form-header">
+                        <h3>Need Help With Your Gate Project?</h3>
+                        <p>Send us your details and we’ll help you choose the right gate, check your measurements, or arrange a free consultation if needed.</p>
+                    </div>
+
+                    <form class="quote-form" id="quoteForm" novalidate>
+
+                        <!-- Honeypot — bots fill, humans don't -->
+                        <div class="honeypot" aria-hidden="true">
+                            <label for="website">Website (leave blank)</label>
+                            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                            <label for="fullName">Full Name <span class="required">*</span></label>
+                            <input type="text" id="fullName" name="fullName" required placeholder="John Smith" autocomplete="name">
+                            <span class="field-error-msg" id="err-fullName"></span>
+                        </div>
+                            <div class="form-group">
+                            <label for="phone">Phone Number <small style="font-weight:400;color:#888;">(optional)</small></label>
+                            <input type="tel" id="phone" name="phone" placeholder="+44 7XXX XXX XXX" autocomplete="tel">
+                            <span class="field-error-msg" id="err-phone"></span>
+                        </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                            <label for="email">Email Address <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com" autocomplete="email">
+                            <span class="field-error-msg" id="err-email"></span>
+                        </div>
+                            <div class="form-group">
+                            <label for="postcode">Postcode <small style="font-weight:400;color:#888;">(optional)</small></label>
+                            <input type="text" id="postcode" name="postcode" placeholder="HU1 1AA" autocomplete="postal-code" maxlength="10">
+                            <span class="field-error-msg" id="err-postcode"></span>
+                        </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="gateType">Gate Type <span class="required">*</span></label>
+                            <select id="gateType" name="gateType" required>
+                                <option value="">Select gate type…</option>
+                                <option value="Cantilever Sliding Gate">Cantilever Sliding Gate</option>
+                                <option value="Tracked Sliding Gate">Tracked Sliding Gate</option>
+                                <option value="Swing Gate — Single Leaf">Swing Gate — Single Leaf</option>
+                                <option value="Swing Gate — Double Leaf">Swing Gate — Double Leaf</option>
+                                <option value="Not sure yet">Not sure yet</option>
+                            </select>
+                            <span class="field-error-msg" id="err-gateType"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="widthM">Gate Width (m)</label>
+                                <input type="number" id="widthM" name="widthM" step="0.01" min="0" max="20" placeholder="e.g. 3.50" inputmode="decimal">
+                                <span class="field-error-msg" id="err-widthM"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="heightM">Total Height (m)</label>
+                                <input type="number" id="heightM" name="heightM" step="0.01" min="0" max="5" placeholder="e.g. 1.80" inputmode="decimal">
+                                <span class="field-error-msg" id="err-heightM"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Installation required?</label>
+                            <div class="radio-group" role="radiogroup">
+                                <label class="radio-label">
+                                    <input type="radio" name="installation" value="Yes — I need installation">
+                                    Yes, I need installation
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="installation" value="No — delivery only">
+                                    No, delivery only
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="installation" value="Not sure yet" checked>
+                                    Not sure yet
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message / Additional details</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us about your project, any specific requirements, or questions you have…" maxlength="2000"></textarea>
+                        </div>
+
+                        <div class="form-group upload-wrapper">
+                            <label for="photo" class="upload-label">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                                <div class="upload-label-text">
+                                    <span>Upload site photo (optional)</span>
+                                    <small>JPG / PNG / WebP, max 8 MB — helps us provide a more accurate quote</small>
+                                </div>
+                            </label>
+                            <input type="file" id="photo" name="photo" accept="image/jpeg,image/png,image/webp" class="upload-input">
+                            <div class="upload-preview" id="uploadPreview"></div>
+                            <span class="field-error-msg" id="err-photo"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-accent" id="submitBtn">
+                            <span id="submitText">Send Enquiry</span>
+                            <span class="spinner" id="submitSpinner" style="display:none;"></span>
+                        </button>
+
+                        <div class="form-message error" id="formError">
+                            We couldn't send your message right now. Please try again, or contact us directly:
+                            <a href="https://wa.me/447950695780" target="_blank" rel="noopener">WhatsApp</a> ·
+                            <a href="tel:+447950695780">Call +447950695780</a> ·
+                            <a href="mailto:info@msgates.co.uk">info@msgates.co.uk</a>
+                        </div>
+
+                        <p class="form-disclaimer">
+                            By submitting this form, you agree to our <a href="../privacy/">Privacy Policy</a>.
+                            We'll only use your information to respond to your enquiry.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-cta">
+            <div class="footer-cta-content">
+                <h2>Not Sure Which Gate Is Right for You?</h2>
+                <p>If you’re not sure which gate type, size, or system is best for your driveway, we can help. Send us your details and we’ll review your project, check your measurements, and arrange a free on-site consultation where available.</p>
+            </div>
+            <div class="footer-cta-buttons">
+                <a href="#quoteForm" class="footer-btn footer-btn-primary">Get Help With My Gate</a>
+                <a href="https://wa.me/447950695780" class="footer-btn footer-btn-whatsapp" target="_blank" rel="noopener">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    WhatsApp Us
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-main">
+      <div class="footer-column">
+    <a href="../" class="footer-brand">MS <span>Gates</span></a>
+    <p class="footer-description">Made-to-measure cantilever and swing gates for homes and businesses across the UK. Heavy-duty steel construction, manual or automatic operation.</p>
+
+    <div class="footer-locations">
+        <h4>Areas We Cover</h4>
+        <p class="footer-locations-intro">Gate installation, automation and servicing available across:</p>
+        <ul class="footer-locations-list">
+            <li>Cheshire</li>
+            <li>Derbyshire</li>
+            <li>East Riding of Yorkshire</li>
+            <li>Greater Manchester</li>
+            <li>Lancashire</li>
+            <li>Leicestershire</li>
+            <li>Lincolnshire</li>
+            <li>Merseyside</li>
+            <li>North Yorkshire</li>
+            <li>Nottinghamshire</li>
+            <li>Shropshire</li>
+            <li>South Yorkshire</li>
+            <li>Staffordshire</li>
+            <li>West Yorkshire</li>
+        </ul>
+    </div>
+</div>
+            <div class="footer-column">
+                <h4>Our Gates</h4>
+                <ul class="footer-links">
+                    <li><a href="../sliding-gates/">Sliding Gates</a></li>
+                    <li><a href="../swing-gates/">Swing Gates</a></li>
+                </ul>
+                <h4 style="margin-top: 32px;">Information</h4>
+                <ul class="footer-links">
+                    <li><a href="../casestudy/">Case Study</a></li>
+                    <li><a href="../faq/">FAQ</a></li>
+                    <li><a href="../blog/">Blog</a></li>
+                    <li><a href="../contact/">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <ul class="footer-contact-list">
+                    <li><strong>Phone</strong><a href="tel:+447950695780">+447950695780</a></li>
+                    <li><strong>Email</strong><a href="mailto:info@msgates.co.uk">info@msgates.co.uk</a></li>
+                    <li><strong>WhatsApp</strong><a href="https://wa.me/447950695780" target="_blank" rel="noopener">Chat on WhatsApp</a></li>
+                </ul>
+                <div class="footer-hours">
+                    <h4>Opening Hours</h4>
+                    <ul class="footer-hours-list">
+                        <li><span>Monday-Friday 8:00 AM - 4:00 PM</span></li>
+                        <li><span>Saturday</span> <span>Closed</span></li>
+                        <li><span>Sunday</span> <span>Closed</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Workshops</h4>
+                <div class="footer-workshop-card">
+                    <span class="footer-workshop-label">Main Workshop</span>
+                    <div class="footer-workshop-name">Buzzwind Ltd</div>
+                    <p class="footer-workshop-address">Unit 4, Abraxus Court,<br>Carnaby, Bridlington,<br>YO15 3QY</p>
+                </div>
+                <p class="footer-legal-note">MS Gates is a trading brand operated by Buzzwind Ltd.</p>
+                <div class="footer-company-info">
+                    <p><strong>Company No:</strong> 16249284</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-inner">
+                <div class="footer-legal-links">
+                    <a href="../privacy/">Privacy Policy</a>
+                    <a href="../terms/">Terms &amp; Conditions</a>
+                       <a href="../warranty/">Warranty</a>
+                    <a href="../cookies/">Cookies Policy</a>
+                </div>
+                <div class="footer-copy">© 2025 Buzzwind. All rights reserved.</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MOBILE STICKY CTA -->
+    <div class="mobile-sticky-cta">
+        <a href="#quoteForm" class="btn btn-accent btn-full">Get Help With My Gate</a>
+    </div>
+
+    <!-- WHATSAPP FLOAT -->
+    <a href="https://wa.me/447950695780" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <!-- COOKIE BANNER -->
+    <div id="cookieBanner" class="cookie-banner">
+        <div class="cookie-banner-content">
+            <div class="cookie-banner-text">
+                <h3>🍪 We value your privacy</h3>
+                <p>We use cookies to enhance your browsing experience, analyse site traffic, and personalise content. By clicking "Accept All", you consent to our use of cookies.</p>
+            </div>
+            <div class="cookie-banner-actions">
+                <button type="button" class="cookie-btn cookie-btn-reject" onclick="rejectAllCookies()">Reject All</button>
+                <button type="button" class="cookie-btn cookie-btn-accept" onclick="acceptAllCookies()">Accept All</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ==========================================================
+        // MOBILE MENU
+        // ==========================================================
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+        const navActions = document.querySelector('.nav-actions');
+        if (menuToggle) {
+            menuToggle.addEventListener('click', () => {
+                menuToggle.classList.toggle('active');
+                navMenu.classList.toggle('mobile-open');
+                navActions.classList.toggle('mobile-open');
+                document.body.classList.toggle('menu-open');
+            });
+        }
+        window.addEventListener('resize', () => {
+            if (window.innerWidth >= 992 && menuToggle) {
+                menuToggle.classList.remove('active');
+                navMenu.classList.remove('mobile-open');
+                navActions.classList.remove('mobile-open');
+                document.body.classList.remove('menu-open');
+            }
+        });
+
+        // ==========================================================
+        // COOKIE CONSENT
+        // ==========================================================
+        const COOKIE_CONSENT_KEY = 'ms_gates_cookie_consent';
+        document.addEventListener('DOMContentLoaded', function() {
+            const consent = localStorage.getItem(COOKIE_CONSENT_KEY);
+            if (!consent) {
+                document.getElementById('cookieBanner').classList.add('show');
+            } else {
+                applyConsent(JSON.parse(consent));
+            }
+        });
+        function acceptAllCookies() {
+            const consent = { analytics: true, marketing: true, functionality: true, timestamp: new Date().toISOString() };
+            localStorage.setItem(COOKIE_CONSENT_KEY, JSON.stringify(consent));
+            applyConsent(consent);
+            document.getElementById('cookieBanner').classList.remove('show');
+        }
+        function rejectAllCookies() {
+            const consent = { analytics: false, marketing: false, functionality: false, timestamp: new Date().toISOString() };
+            localStorage.setItem(COOKIE_CONSENT_KEY, JSON.stringify(consent));
+            applyConsent(consent);
+            document.getElementById('cookieBanner').classList.remove('show');
+        }
+        function applyConsent(consent) {
+            gtag('consent', 'update', {
+                'analytics_storage': consent.analytics ? 'granted' : 'denied',
+                'ad_storage': consent.marketing ? 'granted' : 'denied',
+                'ad_user_data': consent.marketing ? 'granted' : 'denied',
+                'ad_personalization': consent.marketing ? 'granted' : 'denied',
+                'functionality_storage': consent.functionality ? 'granted' : 'denied',
+                'personalization_storage': consent.functionality ? 'granted' : 'denied'
+            });
+        }
+
+        // ==========================================================
+        // PHOTO UPLOAD PREVIEW
+        // ==========================================================
+        const photoInput = document.getElementById('photo');
+        const uploadPreview = document.getElementById('uploadPreview');
+        const uploadLabel = document.querySelector('.upload-label');
+        const MAX_PHOTO_SIZE = 8 * 1024 * 1024; // 8 MB
+
+        if (photoInput) {
+            photoInput.addEventListener('change', function(e) {
+                const file = e.target.files[0];
+                clearFieldError('photo');
+                if (!file) { resetUpload(); return; }
+
+                if (file.size > MAX_PHOTO_SIZE) {
+                    setFieldError('photo', 'File is too large. Maximum size is 8 MB.');
+                    photoInput.value = '';
+                    return;
+                }
+
+                const allowed = ['image/jpeg', 'image/png', 'image/webp'];
+                if (!allowed.includes(file.type)) {
+                    setFieldError('photo', 'Please upload a JPG, PNG, or WebP image.');
+                    photoInput.value = '';
+                    return;
+                }
+
+                showFilePreview(file);
+            });
+        }
+        function showFilePreview(file) {
+            uploadPreview.classList.add('has-file');
+            uploadPreview.innerHTML = `
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                <span class="file-name">${escapeHtml(file.name)}</span>
+                <button type="button" class="remove-file" aria-label="Remove file">✕</button>
+            `;
+            uploadLabel.style.display = 'none';
+            uploadPreview.querySelector('.remove-file').addEventListener('click', resetUpload);
+        }
+        function resetUpload() {
+            if (photoInput) photoInput.value = '';
+            uploadPreview.classList.remove('has-file');
+            uploadPreview.innerHTML = '';
+            uploadLabel.style.display = 'flex';
+        }
+        function escapeHtml(str) {
+            const div = document.createElement('div');
+            div.textContent = str;
+            return div.innerHTML;
+        }
+
+        // ==========================================================
+        // FORM VALIDATION + SUBMISSION
+        // ==========================================================
+        // Webhook: dedicated MS Gates Make scenario (separate from Buzzwind)
+        const MAKE_WEBHOOK = 'https://hook.eu1.make.com/nkw8l8bd9sp7ocoqeu33oou7oedrkf4i';
+        const UK_POSTCODE_REGEX = /^[A-Z]{1,2}\d[\dA-Z]?\s?\d[A-Z]{2}$/i;
+        const PHONE_REGEX = /^[+\d\s\-()]{7,20}$/;
+        const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        const form = document.getElementById('quoteForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const submitText = document.getElementById('submitText');
+        const submitSpinner = document.getElementById('submitSpinner');
+        const formError = document.getElementById('formError');
+
+        function setFieldError(field, msg) {
+            const input = document.getElementById(field);
+            const errSpan = document.getElementById('err-' + field);
+            if (input) input.classList.add('error');
+            if (errSpan) errSpan.textContent = msg;
+        }
+        function clearFieldError(field) {
+            const input = document.getElementById(field);
+            const errSpan = document.getElementById('err-' + field);
+            if (input) input.classList.remove('error');
+            if (errSpan) errSpan.textContent = '';
+        }
+        function clearAllErrors() {
+            ['fullName','phone','email','postcode','gateType','widthM','heightM','photo'].forEach(clearFieldError);
+            formError.classList.remove('show');
+        }
+
+        function validateForm(data) {
+            let firstErrorField = null;
+            const required = ['fullName','email','gateType'];
+
+            required.forEach(f => {
+                if (!data[f] || !data[f].toString().trim()) {
+                    setFieldError(f, 'This field is required.');
+                    if (!firstErrorField) firstErrorField = f;
+                }
+            });
+
+            if (data.email && !EMAIL_REGEX.test(data.email)) {
+                setFieldError('email', 'Please enter a valid email address.');
+                if (!firstErrorField) firstErrorField = 'email';
+            }
+            if (data.phone && !PHONE_REGEX.test(data.phone)) {
+                setFieldError('phone', 'Please enter a valid phone number.');
+                if (!firstErrorField) firstErrorField = 'phone';
+            }
+            if (data.postcode && !UK_POSTCODE_REGEX.test(data.postcode.trim())) {
+                setFieldError('postcode', 'Please enter a valid UK postcode (e.g. HU1 1AA).');
+                if (!firstErrorField) firstErrorField = 'postcode';
+            }
+            if (data.widthM) {
+                const w = parseFloat(data.widthM);
+                if (isNaN(w) || w <= 0 || w > 20) {
+                    setFieldError('widthM', 'Enter a valid width in metres.');
+                    if (!firstErrorField) firstErrorField = 'widthM';
+                }
+            }
+            if (data.heightM) {
+                const h = parseFloat(data.heightM);
+                if (isNaN(h) || h <= 0 || h > 5) {
+                    setFieldError('heightM', 'Enter a valid height in metres.');
+                    if (!firstErrorField) firstErrorField = 'heightM';
+                }
+            }
+
+            return firstErrorField;
+        }
+
+        function setSubmitting(isSubmitting) {
+            submitBtn.disabled = isSubmitting;
+            submitText.style.display = isSubmitting ? 'none' : 'inline';
+            submitSpinner.style.display = isSubmitting ? 'inline-block' : 'none';
+            if (isSubmitting) {
+                submitBtn.insertBefore(document.createTextNode('Sending… '), submitSpinner);
+            } else {
+                // Remove the "Sending… " text node if present
+                submitBtn.childNodes.forEach(node => {
+                    if (node.nodeType === Node.TEXT_NODE) submitBtn.removeChild(node);
+                });
+            }
+        }
+
+        form.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            clearAllErrors();
+
+            // Honeypot — silent reject for bots
+            if (document.getElementById('website').value.trim() !== '') {
+                // Pretend success but do nothing
+                window.location.href = '/thank-you/?source=contact';
+                return;
+            }
+
+            // Collect form data
+            const data = {
+                fullName: document.getElementById('fullName').value.trim(),
+                phone: document.getElementById('phone').value.trim(),
+                email: document.getElementById('email').value.trim(),
+                postcode: document.getElementById('postcode').value.trim().toUpperCase(),
+                gateType: document.getElementById('gateType').value,
+                widthM: document.getElementById('widthM').value.trim(),
+                heightM: document.getElementById('heightM').value.trim(),
+                installation: (document.querySelector('input[name="installation"]:checked') || {}).value || '',
+                message: document.getElementById('message').value.trim()
+            };
+
+            const firstError = validateForm(data);
+            if (firstError) {
+                const el = document.getElementById(firstError);
+                if (el) {
+                    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    setTimeout(() => el.focus({ preventScroll: true }), 400);
+                }
+                return;
+            }
+
+            // Build FormData (multipart) to support photo upload
+            const formData = new FormData();
+            Object.keys(data).forEach(k => formData.append(k, data[k]));
+
+            // Photo
+            const photoFile = photoInput.files[0];
+            if (photoFile) formData.append('photo', photoFile, photoFile.name);
+
+            // Meta
+            // Meta — source identifies MS Gates (vs Buzzwind) in the shared inbox
+            formData.append('source', 'msgates');
+            formData.append('form_type', 'contact_form');
+            formData.append('submittedAt', new Date().toISOString());
+            formData.append('pageUrl', window.location.href);
+            formData.append('referrer', document.referrer || '');
+
+            setSubmitting(true);
+
+            try {
+                const response = await fetch(MAKE_WEBHOOK, {
+                    method: 'POST',
+                    body: formData
+                });
+
+                if (!response.ok) throw new Error('Webhook responded with ' + response.status);
+
+                // GA4 lead event before redirect
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({
+                    event: 'generate_lead',
+                    lead_type: 'contact',
+                    form_id: 'quoteForm'
+                });
+
+                // Redirect to thank-you with first name
+                const firstName = encodeURIComponent(data.fullName.split(' ')[0] || '');
+                window.location.href = '/thank-you/?source=contact' + (firstName ? '&name=' + firstName : '');
+
+            } catch (err) {
+                console.error('Form submission failed:', err);
+                setSubmitting(false);
+                formError.classList.add('show');
+                formError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        });
+
+        // Clear field errors as user types
+        ['fullName','phone','email','postcode','gateType','widthM','heightM'].forEach(field => {
+            const el = document.getElementById(field);
+            if (el) {
+                el.addEventListener('input', () => clearFieldError(field));
+                el.addEventListener('change', () => clearFieldError(field));
+            }
+        });
+    </script>
+    <script src="/cookie-consent.js" defer></script>
+</body>
+</html>

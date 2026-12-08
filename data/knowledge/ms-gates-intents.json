@@ -1,0 +1,44 @@
+{
+  "intents": [
+    {
+      "id": "technical_question",
+      "name": "Technical question",
+      "description": "Customer asks how something works or asks about materials, foundations, automation, safety, wind, planning, maintenance or gate construction."
+    },
+    {
+      "id": "buying_advice",
+      "name": "Buying advice",
+      "description": "Customer is trying to decide what type of gate, material, style, automation or access control is suitable."
+    },
+    {
+      "id": "price_question",
+      "name": "Price question",
+      "description": "Customer asks how much a gate costs or wants an estimate for a specific configuration."
+    },
+    {
+      "id": "calculator_help",
+      "name": "Calculator help",
+      "description": "Customer is using or should use the online calculator and needs help choosing options."
+    },
+    {
+      "id": "custom_quote",
+      "name": "Custom quote",
+      "description": "Customer has a non-standard gate, unusual site, very wide entrance, custom design, repair, replacement or unclear technical situation."
+    },
+    {
+      "id": "service_problem",
+      "name": "Service problem",
+      "description": "Customer has an existing gate problem, fault, noise, remote issue, photocell problem or automation issue."
+    },
+    {
+      "id": "planning_permission",
+      "name": "Planning permission",
+      "description": "Customer asks about UK council rules, conservation area, listed building, gate height or public road restrictions."
+    },
+    {
+      "id": "human_contact",
+      "name": "Human contact",
+      "description": "Customer wants to speak to a person, book a visit, Get Help With My Gate, complain or confirm an order."
+    }
+  ]
+}

@@ -1,0 +1,3081 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium sliding gates in 6 infill styles: Vertical Bars, Vertical Composite, Palisade, Bars & Composite, Horizontal Composite, Horizontal Panels. Configure online.">
+    <title>Sliding Gates | Configure Online | MS Gates UK</title>
+
+    <!-- Consent Mode v2 -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('consent', 'default', {
+            'ad_storage': 'denied', 'ad_user_data': 'denied', 'ad_personalization': 'denied',
+            'analytics_storage': 'denied', 'functionality_storage': 'denied',
+            'personalization_storage': 'denied', 'security_storage': 'granted', 'wait_for_update': 500
+        });
+        gtag('set', 'url_passthrough', true);
+        gtag('set', 'ads_data_redaction', true);
+    </script>
+
+<!-- Google Tag Manager — deferred until first interaction or 3s -->
+<script>
+(function(w, d, s, l, i) {
+    function loadGTM() {
+        if (w.__gtmLoaded) return;
+        w.__gtmLoaded = true;
+        w[l] = w[l] || [];
+        w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s),
+            dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+    }
+    var events = ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'];
+    function trigger() {
+        loadGTM();
+        events.forEach(function(ev) {
+            w.removeEventListener(ev, trigger, { passive: true });
+        });
+        clearTimeout(timer);
+    }
+    events.forEach(function(ev) {
+        w.addEventListener(ev, trigger, { passive: true });
+    });
+    var timer = setTimeout(trigger, 3000);
+})(window, document, 'script', 'dataLayer', 'GTM-WP2PM8DQ');
+</script>
+<!-- End Google Tag Manager -->
+
+<!-- Self-hosted fonts: preload critical weights -->
+    <link rel="preload" href="../fonts/dm-sans-v17-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/dm-sans-v17-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/playfair-display-v40-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/styles.css?v=4">
+
+    <!-- Local styles for dimension inputs + imperial hint -->
+    <style>
+        .config-imperial-hint {
+            margin-top: 6px;
+            font-size: 13px;
+            color: #666;
+            min-height: 18px;
+        }
+        .config-imperial-hint.invalid {
+            color: #b91c1c;
+        }
+        .config-input[type="number"]::-webkit-outer-spin-button,
+        .config-input[type="number"]::-webkit-inner-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+        .config-input[type="number"] {
+            -moz-appearance: textfield;
+            appearance: textfield;
+        }
+
+        /* Made-to-order warning bar — between price meta and action buttons */
+        .config-mto-warning {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 14px 0 12px;
+            padding: 10px 14px;
+            background: #fff1f0;
+            border: 1px solid #fecaca;
+            border-left: 4px solid #dc2626;
+            border-radius: 8px;
+            font-size: 13.5px;
+            font-weight: 600;
+            color: #991b1b;
+            line-height: 1.4;
+        }
+        .config-mto-warning-icon {
+            flex: 0 0 22px;
+            width: 22px;
+            height: 22px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            color: #dc2626;
+        }
+        .config-mto-warning-text {
+            flex: 1;
+        }
+        .config-mto-warning-text small {
+            display: block;
+            font-size: 12px;
+            font-weight: 500;
+            color: #b91c1c;
+            margin-top: 2px;
+            line-height: 1.4;
+        }
+
+        /* Unit selector (m / mm / ft+in) */
+        .config-unit-toggle {
+            display: flex;
+            gap: 6px;
+            margin-bottom: 16px;
+            background: #f1f5f9;
+            padding: 4px;
+            border-radius: 10px;
+        }
+        .config-unit-btn {
+            flex: 1;
+            padding: 9px 8px;
+            font-size: 13.5px;
+            font-weight: 600;
+            color: #475569;
+            background: transparent;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+            transition: background 0.18s, color 0.18s, box-shadow 0.18s;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .config-unit-btn:hover { color: #0f172a; }
+        .config-unit-btn.active {
+            background: #ffffff;
+            color: #0f172a;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+        }
+        /* Feet & inches dual input */
+        .config-ftin-row {
+            display: flex;
+            gap: 10px;
+        }
+        .config-ftin-group {
+            position: relative;
+            flex: 1;
+        }
+        .config-ftin-group .config-input {
+            width: 100%;
+            padding-right: 38px;
+        }
+        .config-ftin-unit {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 13px;
+            font-weight: 600;
+            color: #94a3b8;
+            pointer-events: none;
+        }
+        /* Post-set inclusion note */
+        .config-postset-note {
+            margin: 4px 0 18px;
+            font-size: 13.5px;
+            font-weight: 500;
+        }
+    </style>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CollectionPage",
+                "url": "https://msgates.co.uk/sliding-gates/",
+                "name": "Sliding Gates | MS Gates UK",
+                "description": "Premium sliding gates in 6 infill styles. Configure online with instant pricing."
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://msgates.co.uk" },
+                    { "@type": "ListItem", "position": 2, "name": "Sliding Gates", "item": "https://msgates.co.uk/sliding-gates/" }
+                ]
+            }
+        ]
+    }
+    </script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WP2PM8DQ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="trust-bar">
+            <div class="trust-bar-content">
+                <span class="trust-item">UK Made</span>
+                <span class="trust-item">Heavy-Duty Steel</span>
+                <span class="trust-item">Warranty Included</span>
+                <span class="trust-item">Nationwide Delivery</span>
+                <span class="trust-item">4-6 Weeks Lead Time</span>
+            </div>
+        </div>
+
+        <nav class="nav-container">
+            <a href="../" class="logo">
+                MS <span>Gates</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="../sliding-gates/" class="nav-link active">Sliding Gates</a></li>
+                <li class="nav-item"><a href="../swing-gates/" class="nav-link">Swing Gates</a></li>
+                <li class="nav-item"><a href="../casestudy/" class="nav-link">Case Study</a></li>
+                <li class="nav-item"><a href="../blog/" class="nav-link">Blog</a></li>
+                <li class="nav-item"><a href="../faq/" class="nav-link">FAQ</a></li>
+                <li class="nav-item"><a href="../contact/" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="https://wa.me/447950695780" class="whatsapp-link" target="_blank" rel="noopener">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    WhatsApp
+                </a>
+                <a href="tel:+447950695780" class="contact-link">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    Call
+                </a>
+            </div>
+
+            <button class="menu-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </nav>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <div class="container">
+            <ol class="breadcrumb-list">
+                <li class="breadcrumb-item"><a href="../">Home</a></li>
+                <li class="breadcrumb-item active">Sliding Gates</li>
+            </ol>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+<section class="page-hero">
+    <div class="container">
+        <h1>Three customers. Twelve gates.<br><span class="text-accent">Four years of trust.</span></h1>
+        <p class="page-hero-description">These aren't one-off sales. These are the clients who kept coming back — and brought their friends.</p>
+    </div>
+</div>
+
+      <!-- WARRANTY BADGE + INSTALLATIONS (mobile only) -->
+<div class="warranty-badge-mobile">
+    <img src="../images/warranty-badge.webp"
+         alt="MS Gates 4 Year Limited Warranty"
+         width="160" height="160" loading="lazy">
+    <div class="warranty-badge-stat">
+        <span class="warranty-badge-stat-icon">🏆</span>
+        <span class="warranty-badge-stat-text">
+            <strong>300+ Installations</strong>
+            <small>Across the UK</small>
+        </span>
+    </div>
+</div>
+   </section>
+
+    <!-- SYSTEM INFO -->
+    <section class="system-info">
+        <div class="container">
+            <div class="system-info-box">
+                <div class="system-info-icon">ℹ️</div>
+                <div class="system-info-content">
+                    <h3>Two Systems Available</h3>
+                    <p>All sliding gates below can be manufactured as a <strong>Tracked Sliding Gate</strong> (runs on a ground rail) or a <strong>Cantilever Sliding Gate</strong> (no ground track required — ideal for uneven surfaces, gravel driveways, and harsh weather conditions).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+     <section class="section configurator-heading-section">
+        <div class="container">
+           <div class="section-header">
+                <span class="section-label">Online Configurator</span>
+                <h2>Configure Your <span class="text-accent">Sliding Gate</span></h2>
+                <p>Choose your style below — then build your perfect gate step by step. Pricing updates in real time.</p>
+             </div>
+          </div>
+    </section>
+
+    <!-- PRODUCT GRID - 6 CARDS -->
+    <section class="section category-products" id="cardsTop" style="padding-top: 0;">
+        <div class="container">
+            <div class="category-grid">
+
+                <!-- Card 1: Vertical Bars -->
+                <article class="category-card">
+                    <div class="category-card-image">
+                        <img src="../images/sliding-vertical-bars.webp" alt="Sliding gate with vertical bar infill" loading="lazy">
+                    </div>
+                    <div class="category-card-content">
+                        <h3>Vertical Bars</h3>
+                        <p>Classic steel bar infill for a clean, secure look. High visibility design.</p>
+                        <div class="category-card-actions">
+                            <button type="button" class="btn btn-accent btn-sm" data-configure="vertical-bars">Configure</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2: Vertical Composite -->
+                <article class="category-card">
+                    <div class="category-card-image">
+                        <img src="../images/sliding-vertical-composite.webp" alt="Sliding gate with vertical composite infill" loading="lazy">
+                    </div>
+                    <div class="category-card-content">
+                        <h3>Vertical Composite</h3>
+                        <p>Wood-effect composite slats in vertical orientation. Modern privacy.</p>
+                        <div class="category-card-actions">
+                            <button type="button" class="btn btn-accent btn-sm" data-configure="vertical-composite">Configure</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3: Palisade -->
+                <article class="category-card">
+                    <div class="category-card-image">
+                        <img src="../images/sliding-palisade.webp" alt="Sliding gate with palisade infill" loading="lazy">
+                    </div>
+                    <div class="category-card-content">
+                        <h3>Palisade</h3>
+                        <p>Triple-pointed pales for maximum security. Commercial &amp; industrial grade.</p>
+                        <div class="category-card-actions">
+                            <button type="button" class="btn btn-accent btn-sm" data-configure="palisade">Configure</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 4: Bars & Composite -->
+                <article class="category-card">
+                    <div class="category-card-image">
+                        <img src="../images/sliding-bars-and-composite.webp" alt="Sliding gate with bars and composite infill" loading="lazy">
+                    </div>
+                    <div class="category-card-content">
+                        <h3>Bars &amp; Composite</h3>
+                        <p>Mix of vertical bars and wood-effect composite slats.</p>
+                        <div class="category-card-actions">
+                            <button type="button" class="btn btn-accent btn-sm" data-configure="bars-and-composite">Configure</button>
+                       </div>
+                    </div>
+                </article>
+
+                <!-- Card 5: Horizontal Composite -->
+                <article class="category-card">
+                    <div class="category-card-image">
+                        <img src="../images/sliding-horizontal-composite.webp" alt="Sliding gate with horizontal composite infill" loading="lazy">
+                    </div>
+                    <div class="category-card-content">
+                        <h3>Horizontal Composite</h3>
+                        <p>Wood-effect composite slats in horizontal layout. Full privacy.</p>
+                        <div class="category-card-actions">
+                            <button type="button" class="btn btn-accent btn-sm" data-configure="horizontal-composite">Configure</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 6: Horizontal Panels -->
+                <article class="category-card">
+                    <div class="category-card-image">
+                        <img src="../images/sliding-horizontal-panels.webp" alt="Sliding gate with horizontal metal panels" loading="lazy">
+                    </div>
+                    <div class="category-card-content">
+                        <h3>Horizontal Panels</h3>
+                        <p>Solid steel louvre panels for a sleek, contemporary aesthetic.</p>
+                        <div class="category-card-actions">
+                            <button type="button" class="btn btn-accent btn-sm" data-configure="horizontal-panels">Configure</button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================================
+         CONFIGURATOR SECTION - LIGHT MS GATES THEME
+         ================================================================= -->
+       <section id="configurator" class="section configurator-section">
+        <div class="container">
+            <!-- Step dots -->
+            <div class="config-step-dots" id="configStepDots">
+                <span class="config-step-dot" data-step="-1"></span>
+                <span class="config-step-line"></span>
+                <span class="config-step-dot" data-step="0"></span>
+                <span class="config-step-line"></span>
+                <span class="config-step-dot" data-step="1"></span>
+                <span class="config-step-line"></span>
+                <span class="config-step-dot" data-step="2"></span>
+                <span class="config-step-line"></span>
+                <span class="config-step-dot" data-step="3"></span>
+                <span class="config-step-line"></span>
+                <span class="config-step-dot" data-step="4"></span>
+                <span class="config-step-line"></span>
+                <span class="config-step-dot" data-step="5"></span>
+                <span class="config-step-line"></span>
+                <span class="config-step-dot" data-step="6"></span>
+            </div>
+
+            <div class="config-layout">
+
+                <!-- LEFT COLUMN - FORM -->
+                <div class="config-form" id="configForm">
+                    <!-- Step 0: Gate System -->
+<div class="config-card" data-section="-1">
+    <div class="config-section-header open" onclick="toggleConfigSection(-1)">
+        <div class="config-section-title">
+            <span class="config-step-num">00</span>
+            <h3>Gate System <span class="config-required">*</span></h3>
+        </div>
+        <svg class="config-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+    </div>
+    <div class="config-section-body config-section-body-lg" style="max-height:none">
+        <div class="config-option-grid config-option-grid-2" id="gateSystemOptions">
+            <div class="config-option" data-value="Tracked Sliding Gate" onclick="selectGateSystem(this)">
+                <div class="config-option-title">Tracked Sliding Gate</div>
+                <div class="config-option-sub">Runs on a ground rail. Best for level surfaces.</div>
+            </div>
+            <div class="config-option" data-value="Cantilever Sliding Gate" onclick="selectGateSystem(this)">
+                <div class="config-option-title">Cantilever Sliding Gate</div>
+                <div class="config-option-sub">No ground track. Best for uneven surfaces, gravel, harsh weather.</div>
+            </div>
+        </div>
+        <div class="config-info config-info-hidden" id="gateSystemInfo">
+            ℹ️ Please select a gate system before continuing.
+        </div>
+    </div>
+</div>
+
+                    <!-- Step 1: Selected Gate Style -->
+                    <div class="config-card" data-section="0">
+                        <div class="config-section-header open" onclick="toggleConfigSection(0)">
+                            <div class="config-section-title">
+                                <span class="config-step-num">01</span>
+                                <h3>Selected Gate Style</h3>
+                            </div>
+                            <svg class="config-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </div>
+                        <div class="config-section-body" style="max-height:none">
+                            <!-- Hidden style options — kept for internal preselection logic -->
+                            <div id="gateStyleOptions" hidden aria-hidden="true">
+                                <div class="config-option" data-value="Vertical Metal Bars"></div>
+                                <div class="config-option" data-value="Composite Infill"></div>
+                                <div class="config-option" data-value="Horizontal Metal Infill"></div>
+                                <div class="config-option" data-value="Bars and Composite"></div>
+                            </div>
+
+                            <!-- Visible "Configuring" banner -->
+                            <div class="config-selected-banner" id="configuringPanel">
+                                <div class="config-selected-inner">
+                                    <span class="config-selected-label">Configuring:</span>
+                                    <strong id="configuringName">—</strong>
+                                    <span class="config-selected-note" id="configuringNote"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Size -->
+                    <div class="config-card" data-section="1">
+                        <div class="config-section-header open" onclick="toggleConfigSection(1)">
+                            <div class="config-section-title">
+                                <span class="config-step-num">02</span>
+                                <h3>Size</h3>
+                            </div>
+                            <svg class="config-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </div>
+                        <div class="config-section-body config-section-body-lg" style="max-height:none">
+                            <!-- Unit selector (shared for Width + Height) -->
+                            <div class="config-unit-toggle" id="unitToggle" role="group" aria-label="Measurement unit">
+                                <button type="button" class="config-unit-btn active" data-unit="m" onclick="setSizeUnit('m')">Metres</button>
+                                <button type="button" class="config-unit-btn" data-unit="mm" onclick="setSizeUnit('mm')">Millimetres</button>
+                                <button type="button" class="config-unit-btn" data-unit="ftin" onclick="setSizeUnit('ftin')">Feet &amp; Inches</button>
+                            </div>
+
+                            <!-- WIDTH -->
+                            <div class="config-field">
+                                <label class="config-label" id="gateWidthLabel">Gate Width (m) <span class="config-tip" data-tip="Enter the clear opening width. Min 3.00 m, Max 8.00 m. The total gate length includes a counterweight (~35%).">ⓘ</span></label>
+                                <!-- Metric / mm single input -->
+                                <input type="number" class="config-input config-unit-input" id="gateWidth" inputmode="decimal" step="0.01" placeholder="e.g. 3.50" oninput="onWidthChange(this.value)">
+                                <!-- Feet & inches dual input -->
+                                <div class="config-ftin-row config-hidden" id="gateWidthFtin">
+                                    <div class="config-ftin-group">
+                                        <input type="number" class="config-input" id="gateWidthFt" inputmode="numeric" step="1" min="0" placeholder="ft" oninput="onWidthFtinChange()">
+                                        <span class="config-ftin-unit">ft</span>
+                                    </div>
+                                    <div class="config-ftin-group">
+                                        <input type="number" class="config-input" id="gateWidthIn" inputmode="numeric" step="1" min="0" max="11" placeholder="in" oninput="onWidthFtinChange()">
+                                        <span class="config-ftin-unit">in</span>
+                                    </div>
+                                </div>
+                                <div class="config-imperial-hint" id="gateWidthImperial"></div>
+                            </div>
+
+                            <!-- HEIGHT -->
+                            <div class="config-field">
+                                <label class="config-label" id="totalHeightLabel">Total Height (m) <span class="config-tip" data-tip="Total height from ground level to the highest point of the gate, including spikes or spear tops when selected. Min 1.00 m, Max 2.40 m.">ⓘ</span></label>
+                                <input type="number" class="config-input config-unit-input" id="totalHeight" inputmode="decimal" step="0.01" placeholder="e.g. 1.60" oninput="onHeightChange(this.value)">
+                                <div class="config-ftin-row config-hidden" id="totalHeightFtin">
+                                    <div class="config-ftin-group">
+                                        <input type="number" class="config-input" id="totalHeightFt" inputmode="numeric" step="1" min="0" placeholder="ft" oninput="onHeightFtinChange()">
+                                        <span class="config-ftin-unit">ft</span>
+                                    </div>
+                                    <div class="config-ftin-group">
+                                        <input type="number" class="config-input" id="totalHeightIn" inputmode="numeric" step="1" min="0" max="11" placeholder="in" oninput="onHeightFtinChange()">
+                                        <span class="config-ftin-unit">in</span>
+                                    </div>
+                                </div>
+                                <div class="config-imperial-hint" id="totalHeightImperial"></div>
+                            </div>
+
+                            <!-- Post-set inclusion note (above Top Finish) -->
+                            <div class="config-info config-postset-note">
+                                ℹ️ All prices include the required metal post set.
+                            </div>
+                           <div class="config-field">
+    <label class="config-label">Top Finish</label>
+    <div class="config-option-grid config-option-grid-3" id="topFinishOptions">
+        <div class="config-option config-option-with-image" data-value="Plain Top" onclick="selectTopFinish(this)">
+            <div class="config-option-image">
+                <img src="../images/top-finish-plain.webp" alt="Plain top finish" loading="lazy">
+            </div>
+            <div class="config-option-title">Plain Top</div>
+        </div>
+        <div class="config-option config-option-with-image" data-value="Spikes" onclick="selectTopFinish(this)">
+            <div class="config-option-image">
+                <img src="../images/top-finish-spikes.webp" alt="Spikes top finish" loading="lazy">
+            </div>
+            <div class="config-option-title">Spikes</div>
+            <div class="config-option-price">+£120</div>
+        </div>
+        <div class="config-option config-option-with-image" data-value="Spear Tops" onclick="selectTopFinish(this)">
+            <div class="config-option-image">
+                <img src="../images/top-finish-spear.webp" alt="Spear tops finish" loading="lazy">
+            </div>
+            <div class="config-option-title">Spear Tops</div>
+            <div class="config-option-price">+£160</div>
+        </div>
+    </div>
+    <div class="config-info config-info-hidden" id="topFinishInfo">
+        ℹ️ Decorative top finish is included in the total height.
+    </div>
+</div>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Operation -->
+                    <div class="config-card" data-section="2">
+                        <div class="config-section-header open" onclick="toggleConfigSection(2)">
+                            <div class="config-section-title">
+                                <span class="config-step-num">03</span>
+                                <h3>Operation Type</h3>
+                            </div>
+                            <svg class="config-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </div>
+                        <div class="config-section-body config-section-body-lg" style="max-height:none">
+                            <div class="config-option-grid config-option-grid-2" id="operationOptions">
+                                <div class="config-option" data-value="Manual" onclick="selectOperation(this)">
+                                    <div class="config-option-title">Manual</div>
+                                    <div class="config-option-sub">Hand-operated sliding</div>
+                                </div>
+                                <div class="config-option" data-value="Electric" onclick="selectOperation(this)">
+                                    <div class="config-option-title">Electric</div>
+                                    <div class="config-option-sub">Motorised automation</div>
+                                </div>
+                            </div>
+
+                            <div class="config-field config-hidden" id="manualOptions">
+                                <label class="config-label">Manual Locking Option</label>
+                                <div class="config-option-grid config-option-grid-2">
+                                    <div class="config-option" data-value="Without Lock" onclick="selectManualLock(this)">
+                                        <div class="config-option-title">Without Lock</div>
+                                    </div>
+                                    <div class="config-option" data-value="With Lock" onclick="selectManualLock(this)">
+                                        <div class="config-option-title">With Lock</div>
+                                        <div class="config-option-price">+£85</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="config-field config-hidden" id="electricOptions">
+                                <label class="config-label">Opener Type <span class="config-tip" data-tip="Heavier or wider gates may require a premium opener.">ⓘ</span></label>
+                                <div class="config-option-grid config-option-grid-2">
+                                    <div class="config-option" data-value="Standard Opener" onclick="selectOpener(this)">
+                                        <div class="config-option-title">Standard Opener</div>
+                                        <div class="config-option-sub">For gates up to 6000mm</div>
+                                        <div class="config-option-price">+£750</div>
+                                    </div>
+                                    <div class="config-option" data-value="Premium Opener" onclick="selectOpener(this)">
+                                        <div class="config-option-title">Premium Opener</div>
+                                        <div class="config-option-sub">Heavy duty, all sizes</div>
+                                        <div class="config-option-price">+£1,100</div>
+                                    </div>
+                                </div>
+                                <div class="config-info config-info-warning config-info-hidden" id="openerWarning">
+                                    ⚠️ <span id="openerWarningText"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                <!-- Step 4: Accessories -->
+<div class="config-card config-hidden" data-section="3" id="accessoriesCard">
+    <div class="config-section-header open" onclick="toggleConfigSection(3)">
+        <div class="config-section-title">
+            <span class="config-step-num">04</span>
+            <h3>Accessories</h3>
+        </div>
+        <svg class="config-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+    </div>
+    <div class="config-section-body config-section-body-lg" style="max-height:none">
+
+        <div class="config-field">
+            <label class="config-label">Entry Access</label>
+            <div class="config-option-grid config-option-grid-2" id="entryAccessOptions">
+                <div class="config-check" data-value="Keypad" onclick="toggleCheck(this,'entryAccess')">
+                    <div class="config-check-row"><span>Keypad</span><span class="config-option-price">+£120</span></div>
+                    <div class="config-check-preview"><img src="../images/access-keypad.webp" alt="Keypad" loading="lazy"></div>
+                </div>
+                <div class="config-check" data-value="Audio Intercom" onclick="toggleCheck(this,'entryAccess')">
+                    <div class="config-check-row"><span>Audio Intercom</span><span class="config-option-price">+£680</span></div>
+                    <div class="config-check-preview"><img src="../images/access-intercom.webp" alt="Audio Intercom" loading="lazy"></div>
+                </div>
+                <div class="config-check" data-value="Video Intercom" onclick="toggleCheck(this,'entryAccess')">
+                    <div class="config-check-row"><span>Video Intercom</span><span class="config-option-price">+£450</span></div>
+                    <div class="config-check-preview"><img src="../images/access-video-intercom.webp" alt="Video intercom" loading="lazy"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="config-field">
+            <label class="config-label">Exit Access Features</label>
+            <div class="config-option-grid config-option-grid-2" id="exitAccessOptions">
+                <div class="config-check" data-value="Keypad" onclick="toggleCheck(this,'exitAccess')">
+                    <div class="config-check-row"><span>Keypad</span><span class="config-option-price">+£120</span></div>
+                    <div class="config-check-preview"><img src="../images/access-keypad.webp" alt="Keypad" loading="lazy"></div>
+                </div>
+                <div class="config-check" data-value="Induction Loop" onclick="toggleCheck(this,'exitAccess')">
+                    <div class="config-check-row"><span>Induction Loop</span><span class="config-option-price">+£560</span></div>
+                    <div class="config-check-preview"><img src="../images/access-induction-loop.webp" alt="Induction loop" loading="lazy"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="config-field config-hidden" id="remoteControlsSection">
+            <label class="config-label">Additional Remote Controls</label>
+            <div class="config-stepper">
+                <button type="button" class="config-stepper-btn" onclick="adjustRemotes(-1)">−</button>
+                <span class="config-stepper-val" id="remoteCount">0</span>
+                <button type="button" class="config-stepper-btn" onclick="adjustRemotes(1)">+</button>
+                <span class="config-stepper-hint">@ £35 each</span>
+            </div>
+        </div>
+
+        <div class="config-field config-hidden" id="safetyFeaturesSection">
+            <label class="config-label">Additional Safety Features</label>
+            <div class="config-option-grid config-option-grid-2" id="safetyOptions">
+                <div class="config-check" data-value="Additional Photocell Line" onclick="toggleCheck(this,'safetyFeatures')">
+                    <div class="config-check-row"><span>Additional Photocell Line</span><span class="config-option-price">+£95</span></div>
+                    <div class="config-check-preview"><img src="../images/safety-photocell.webp" alt="Photocell line" loading="lazy"></div>
+                </div>
+                <div class="config-check" data-value="Safe Edge 1 Set (3 pcs)" onclick="toggleCheck(this,'safetyFeatures')">
+                    <div class="config-check-row"><span>Safe Edge – 1 Set (3 pcs)</span><span class="config-option-price">+£430</span></div>
+                    <div class="config-check-preview"><img src="../images/safety-safe-edge.webp" alt="Safe edge 3 pieces" loading="lazy"></div>
+                </div>
+                <div class="config-check" data-value="Safe Edge 2 Sets (6 pcs)" onclick="toggleCheck(this,'safetyFeatures')">
+                    <div class="config-check-row"><span>Safe Edge – 2 Sets (6 pcs)</span><span class="config-option-price">+£680</span></div>
+                    <div class="config-check-preview"><img src="../images/safety-safe-edge.webp" alt="Safe edge 6 pieces" loading="lazy"></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+                   <!-- Step 5: Colours -->
+<div class="config-card" data-section="4">
+    <div class="config-section-header open" onclick="toggleConfigSection(4)">
+        <div class="config-section-title">
+            <span class="config-step-num">05</span>
+            <h3>Colours</h3>
+        </div>
+        <svg class="config-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+    </div>
+    <div class="config-section-body config-section-body-lg" style="max-height:none">
+        <div class="config-muted-note" id="colourPlaceholder">Select a gate style first to see colour options.</div>
+
+        <!-- Single colour (Vertical Bars / Palisade) -->
+        <div class="config-field config-hidden" id="singleColourSection">
+            <label class="config-label">Gate Colour</label>
+            <div class="config-swatches" id="gateColourSwatches"></div>
+        </div>
+
+        <!-- Dual colour (Composite + Horizontal Metal + Bars & Composite) -->
+        <div class="config-hidden" id="dualColourSection">
+            <!-- Frame: Black + Other -->
+            <div class="config-field">
+                <label class="config-label">Frame Colour</label>
+                <div class="config-frame-options">
+                    <div class="config-frame-option selected" data-value="Black" onclick="selectFrameColour(this,'Black')">
+                        <span class="config-frame-swatch" style="background:#1A1A1A"></span>
+                        <span>Black</span>
+                    </div>
+                    <div class="config-frame-option" data-value="Other" onclick="selectFrameColour(this,'Other')">
+                        <span class="config-frame-swatch" style="background:linear-gradient(135deg,#888,#ccc)"></span>
+                        <span>Other</span>
+                    </div>
+                </div>
+                <div class="config-other-input config-hidden" id="frameOtherInput">
+                    <input type="text" class="config-input" id="frameOtherText" placeholder="Tell us your preferred frame colour (e.g. RAL 7016, anthracite grey)" oninput="onFrameOtherInput(this.value)">
+                    <div class="config-other-hint">ℹ️ Custom colours are confirmed with you before production. No price impact at this stage.</div>
+                </div>
+            </div>
+
+            <!-- Composite panel style label (only for Composite styles) -->
+            <div class="config-field config-hidden" id="infillStyleSection">
+                <label class="config-label">Composite Panel Style</label>
+                <div class="config-option selected" data-value="3D Wood Effect" style="display:inline-flex;">
+                    <div class="config-option-title" style="margin:0">3D Wood Effect</div>
+                </div>
+            </div>
+
+            <!-- Infill colour cards (2x3 grid with images) -->
+            <div class="config-field">
+                <label class="config-label" id="infillColourLabel">Infill Colour</label>
+                <div class="config-panel-grid" id="infillColourCards"></div>
+            </div>
+        </div>
+    </div>
+</div>
+                    <!-- Step 6: Installation & Delivery -->
+                    <div class="config-card" data-section="5">
+                        <div class="config-section-header open" onclick="toggleConfigSection(5)">
+                            <div class="config-section-title">
+                                <span class="config-step-num">06</span>
+                                <h3>Installation &amp; Delivery</h3>
+                            </div>
+                            <svg class="config-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </div>
+                       <div class="config-section-body config-section-body-lg" style="max-height:none">
+
+    <!-- 1. Delivery or Collection FIRST -->
+    <div class="config-field">
+        <label class="config-label">Delivery or Collection</label>
+        <div class="config-option-grid config-option-grid-2" id="fulfilmentOptions">
+            <div class="config-option" data-value="Collection" onclick="selectFulfilment(this)">
+                <div class="config-option-title">Collection</div>
+                <div class="config-option-sub">Pick up from our workshop</div>
+            </div>
+            <div class="config-option" data-value="Delivery" onclick="selectFulfilment(this)">
+                <div class="config-option-title">Delivery</div>
+                <div class="config-option-sub">We deliver to your address</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Postcode (only when Delivery) -->
+    <div class="config-field config-hidden" id="deliveryPostcodeSection">
+        <label class="config-label">Delivery Postcode</label>
+        <div class="config-postcode-row">
+            <input type="text" class="config-input" id="deliveryPostcode" placeholder="e.g. HU1 1AA" maxlength="10" oninput="onPostcodeInput(this.value)">
+            <button type="button" class="btn btn-primary" onclick="checkDelivery()">Check</button>
+        </div>
+        <div class="config-info config-info-hidden" id="deliveryResult"></div>
+        <div class="config-error config-info-hidden" id="postcodeError"></div>
+    </div>
+
+    <!-- 3. Installation (hidden by default — shown only after Delivery + valid postcode ≤ 170mi) -->
+    <div class="config-field config-hidden" id="installationSection">
+        <label class="config-label">Installation</label>
+        <div class="config-option-grid config-option-grid-2" id="installationOptions">
+            <div class="config-option selected" data-value="Without Installation" onclick="selectInstallation(this)">
+                <div class="config-option-title">Without Installation</div>
+                <div class="config-option-sub">Self-fit or own contractor</div>
+            </div>
+            <div class="config-option" data-value="With Installation" onclick="selectInstallation(this)">
+                <div class="config-option-title">With Installation</div>
+                <div class="config-option-sub">Professional fitting</div>
+                <div class="config-option-price" id="installPriceLabel"></div>
+            </div>
+        </div>
+        <div class="config-info config-info-warning config-info-hidden" id="installDistanceWarning">
+            ⚠️ Professional installation is only available within 250 miles of our workshop. For your address, we can offer delivery only.
+        </div>
+        <div class="config-info config-info-hidden" id="installInfo">
+            ℹ️ Installation is available subject to site readiness.<br>
+            ⚠️ Suitable foundations and groundwork must be completed before installation.
+            <label class="config-checkbox-row">
+                <input type="checkbox" id="foundationCheck" onchange="onFoundationCheck()">
+                <span>I understand that foundation and groundwork must be completed before installation.</span>
+            </label>
+        </div>
+    </div>
+  </div>
+</div>
+
+                    <!-- Step 7: Your Details -->
+                    <div class="config-card" data-section="6">
+                        <div class="config-section-header open" onclick="toggleConfigSection(6)">
+                            <div class="config-section-title">
+                                <span class="config-step-num">07</span>
+                                <h3>Your Details</h3>
+                            </div>
+                            <svg class="config-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </div>
+                        <div class="config-section-body config-section-body-lg" style="max-height:none">
+                            <div class="config-form-grid">
+                                <div class="config-field">
+                                    <label class="config-label">Full Name <span class="config-required">*</span></label>
+                                    <input type="text" class="config-input" id="custName" placeholder="John Smith">
+                                </div>
+                                <div class="config-field">
+                                    <label class="config-label">Email Address <span class="config-required">*</span></label>
+                                    <input type="email" class="config-input" id="custEmail" placeholder="john@example.com">
+                                </div>
+                                <div class="config-field">
+                                    <label class="config-label">Phone Number <span class="config-required">*</span></label>
+                                    <input type="tel" class="config-input" id="custPhone" placeholder="+44 7700 900123">
+                                </div>
+                                <div class="config-field">
+                                    <label class="config-label">Company Name</label>
+                                    <input type="text" class="config-input" id="custCompany" placeholder="Optional">
+                                </div>
+                                <div class="config-field config-field-full">
+                                    <label class="config-label">Address Line</label>
+                                    <input type="text" class="config-input" id="custAddress" placeholder="1 Example Street">
+                                </div>
+                                <div class="config-field">
+                                    <label class="config-label">City</label>
+                                    <input type="text" class="config-input" id="custCity" placeholder="Hull">
+                                </div>
+                                <div class="config-field">
+                                    <label class="config-label">Postcode</label>
+                                    <input type="text" class="config-input" id="custPostcode" placeholder="HU1 1AA">
+                                </div>
+                                <div class="config-field config-field-full">
+                                    <label class="config-label">Order Notes</label>
+                                    <textarea class="config-input" id="custNotes" rows="3" placeholder="Any special requirements or delivery instructions..."></textarea>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- RIGHT COLUMN - STICKY SUMMARY -->
+                <aside class="config-summary" id="configSummary">
+                    <div class="config-summary-inner">
+                       <div class="config-preview">
+                    <div class="config-preview-image" id="gatePreviewImage">
+                        <div class="config-preview-placeholder">Select gate style and infill colour</div>
+                    </div>
+                </div>
+
+                        <h3 class="config-summary-title">Order Summary</h3>
+                        <div class="config-summary-content" id="summaryContent">
+                            <div class="config-muted-note">Configure your gate to see the summary.</div>
+                        </div>
+
+                        <div class="config-summary-total">
+                            <div class="config-summary-total-row">
+                                <span>Estimated Total</span>
+                                <button type="button" class="config-breakdown-link" onclick="toggleBreakdown()">Breakdown</button>
+                            </div>
+                            <div class="config-summary-price" id="summaryTotal">£0</div>
+                        </div>
+
+                        <div class="config-breakdown config-info-hidden" id="priceBreakdown"></div>
+
+                        <div class="config-summary-meta">
+                            <div><span>Est. Weight</span><span id="summaryWeight">—</span></div>
+                            <div><span>Transport Length</span><span id="summaryLength">—</span></div>
+                            <div><span>Lead Time</span><span id="summaryLead">—</span></div>
+                        </div>
+               
+                      <div class="config-summary-actions">
+                    <button type="button" class="btn btn-primary btn-full" id="buyNowBtn" onclick="handleBuyNow()" disabled>
+                        <span class="btn-main">🔒 Buy Now</span>
+                        <span class="btn-sub">Pay securely via Stripe</span>
+                    </button>
+                    <button type="button" class="btn btn-secondary btn-full" id="placeOrderBtn" onclick="handlePlaceOrder()" disabled>
+                        <span class="btn-main">Place Order</span>
+                        <span class="btn-sub">We'll review and send payment link within 24h</span>
+                    </button>
+                    <button type="button" class="btn btn-tertiary btn-full" id="requestQuoteBtn" onclick="handleRequestQuote()">
+                        <span class="btn-main"></span>Ask a Question</span>
+                        <span class="btn-sub">Have questions? Ask us first</span>
+                    </button>
+                    <button type="button" class="btn btn-accent btn-full" id="pdfQuoteBtn" onclick="handleGetPdfQuote()">
+                        <span class="btn-main">📄 Download PDF Quote</span>
+                        <span class="btn-sub">No obligation — we'll email your quote</span>
+                    </button>
+                </div>
+
+                        <div class="config-summary-trust">🛡️ Secure checkout powered by Stripe</div>
+                    </div>
+                    <div class="config-summary-options-info">
+                    <strong>Buy Now</strong> — instant secure payment.<br>
+                    <strong>Place Order</strong> — we verify the build, then send you a payment link.<br>
+                    <strong>Ask a Question</strong> — help before ordering? Contact us first.
+                </div>
+                </aside>
+
+            </div>
+        </div>
+    </section>
+</section>
+<!-- NOT SURE / FREE CONSULTATION -->
+<section class="section consult-section">
+    <div class="container">
+        <div class="consult-card">
+            <div class="consult-icon" aria-hidden="true">💬</div>
+            <h2>Not Sure Which Gate Is Right for You?</h2>
+            <p>If you're not sure which gate type, size, or system is best for your driveway, we can help. Send us your details and we'll review your project, check your measurements, and arrange a free on-site consultation where available.</p>
+            <div class="consult-buttons">
+                <a href="../contact/" class="btn btn-primary">Book a Free Consultation</a>
+                <a href="https://wa.me/447950695780" target="_blank" rel="noopener" class="btn btn-secondary">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="margin-right:6px;vertical-align:middle;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Quick Info Section -->
+<section id="info" class="section quick-info-section">
+    <div class="container">
+        <div class="quick-info-grid">
+            <div class="quick-info-card">
+                <div class="quick-info-header">
+                    <div class="quick-info-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                    </div>
+                    <h2>What Is Included</h2>
+                </div>
+                <p>Each gate is made to measure and can be configured for manual or electric operation. Every order is supplied as a complete kit, ready to install on site:</p>
+                <ul class="quick-info-list">
+                    <li>Double support post</li>
+                    <li>Single end post</li>
+                    <li>Stand for the automation opener</li>
+                    <li>Bolts, threaded rods and chemical resin — all fixings required for installation</li>
+                </ul>
+            </div>
+
+            <div class="quick-info-card">
+                <div class="quick-info-header">
+                    <div class="quick-info-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.3 8.7L8.7 21.3a1 1 0 0 1-1.4 0L2.7 16.7a1 1 0 0 1 0-1.4L15.3 2.7a1 1 0 0 1 1.4 0l4.6 4.6a1 1 0 0 1 0 1.4z"/><line x1="7.5" y1="7.5" x2="9.5" y2="9.5"/><line x1="10.5" y1="10.5" x2="12.5" y2="12.5"/><line x1="13.5" y1="13.5" x2="15.5" y2="15.5"/></svg>
+                    </div>
+                    <h2>How Gate Dimensions Work</h2>
+                </div>
+                <p><strong>Width</strong> — The selected width refers to the clear opening width.</p>
+                <p><strong>Total Height</strong> — Measured from ground level to the highest point of the gate, including decorative top finish such as spikes or spear tops when selected.</p>
+                <div class="quick-info-note">
+                    ℹ️ The gate includes a counterweight (~35% of the gate width) which is part of the total structure but not the visible opening.
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- WHY STRONGER — engineering card -->
+<section class="section why-stronger-section">
+    <div class="container">
+        <div class="why-stronger-card">
+            <div class="why-stronger-header">
+                <span class="why-stronger-icon" aria-hidden="true">🛠️</span>
+                <h2>Why Our Gates Are Built Stronger</h2>
+            </div>
+
+            <p>A sliding gate is not just about the visible design. The strength of the frame, the size of the steel profile and the cantilever track all affect how well the gate works over time.</p>
+
+            <p>At MS Gates, we build our gates with properly sized steel sections, matched to the opening width and overall gate size. Smaller gates are built with strong box-section frames, while larger openings require heavier steel profiles and stronger cantilever tracks to reduce flex and support smooth operation.</p>
+
+            <p>For standard sliding gates, we use solid steel frames such as <strong>70×70&nbsp;mm</strong> or <strong>80×80&nbsp;mm</strong> box section, depending on the opening width. Our cantilever gates use a heavy-duty <strong>80×80×5&nbsp;mm</strong> track, not a lighter 3.5&nbsp;mm section often found in cheaper systems.</p>
+
+            <p>For larger gates above 5.5&nbsp;metres, we upgrade the system further, using a <strong>100×100×6&nbsp;mm</strong> cantilever track and a <strong>80×80×4&nbsp;mm  or </strong><strong>100×100×4&nbsp;mm</strong> steel frame for additional strength and stability.</p>
+
+            <p>This means your gate is not only made to measure — it is built as a proper engineered system designed for long-term use.</p>
+
+            <a href="../blog/steel-profile-size/" class="btn btn-primary why-stronger-link">
+                Read More: Why Steel Profile Size Matters in Sliding &amp; Cantilever Gates
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left:6px;"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </a>
+        </div>
+    </div>
+</section>
+    <!-- IMPORTANT NOTES -->
+    <section class="section" style="background: var(--white);">
+        <div class="container">
+            <div class="section-header">
+                <h2>Important Notes</h2>
+            </div>
+            <ul class="config-notes-list">
+                <li>Total height includes decorative top finish when selected. The visible body height of the gate may be lower than the total height.</li>
+                <li>Installation requires completed groundwork and suitable foundations. This must be in place before the installation team arrives.</li>
+                <li>Delivery pricing depends on postcode and distance from our base. Enter your postcode for an accurate delivery quote.</li>
+                <li>Some automation options may depend on final gate size and weight. The system will notify you if a particular opener is not suitable.</li>
+                <li>The gate includes a counterweight section (~35% of total gate length) which allows smooth sliding operation. This is not part of the clear opening width.</li>
+            </ul>
+        </div>
+    </section>
+
+   <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-cta">
+            <div class="footer-cta-content">
+                <h2>Ready to discuss your gate project?</h2>
+                <p>Get a fast guide price, request a formal quote, or contact us directly on WhatsApp.</p>
+            </div>
+            <div class="footer-cta-buttons">
+                <a href="../contact/" class="footer-btn footer-btn-primary">Get Help With My Gate</a>
+                <a href="https://wa.me/447950695780" class="footer-btn footer-btn-whatsapp" target="_blank" rel="noopener">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    WhatsApp Us
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-main">
+      <div class="footer-column">
+    <a href="../" class="footer-brand">MS <span>Gates</span></a>
+    <p class="footer-description">Made-to-measure cantilever and swing gates for homes and businesses across the UK. Heavy-duty steel construction, manual or automatic operation.</p>
+
+    <div class="footer-locations">
+        <h4>Areas We Cover</h4>
+        <p class="footer-locations-intro">Gate installation, automation and servicing available across:</p>
+        <ul class="footer-locations-list">
+          
+            <li>Greater Manchester</li>
+            <li>Lincolnshire</li>
+            <li>Merseyside</li>
+            <li>North Yorkshire</li>
+            <li>Nottinghamshire</li>
+            <li>Shropshire</li>
+            <li>South Yorkshire</li>
+            <li>Staffordshire</li>
+            <li>West Yorkshire</li>
+            <li>Lancashire</li>
+            <li>Leicestershire</li>
+            <li>Cheshire</li>
+            <li>Derbyshire</li>
+            <li>East Riding of Yorkshire</li>
+        </ul>
+    </div>
+</div>
+            <div class="footer-column">
+                <h4>Our Gates</h4>
+                <ul class="footer-links">
+                    <li><a href="../sliding-gates/">Sliding Gates</a></li>
+                    <li><a href="../swing-gates/">Swing Gates</a></li>
+                </ul>
+                <h4 style="margin-top: 32px;">Information</h4>
+                <ul class="footer-links">
+                    <li><a href="../casestudy/">Case Study</a></li>
+                    <li><a href="../faq/">FAQ</a></li>
+                    <li><a href="../blog/">Blog</a></li>
+                    <li><a href="../contact/">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <ul class="footer-contact-list">
+                    <li><strong>Phone</strong><a href="tel:+447950695780">+447950695780</a></li>
+                    <li><strong>Email</strong><a href="mailto:info@msgates.co.uk">info@msgates.co.uk</a></li>
+                    <li><strong>WhatsApp</strong><a href="https://wa.me/447950695780" target="_blank" rel="noopener">Chat on WhatsApp</a></li>
+                </ul>
+                <div class="footer-hours">
+                    <h4>Opening Hours</h4>
+                    <ul class="footer-hours-list">
+                        <li><span>Monday-Friday 8:00 AM - 4:00 PM</span></li>
+                        <li><span>Saturday</span> <span>Closed</span></li>
+                        <li><span>Sunday</span> <span>Closed</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Workshops</h4>
+                <div class="footer-workshop-card">
+                    <span class="footer-workshop-label">Main Workshop</span>
+                    <div class="footer-workshop-name">Buzzwind Ltd</div>
+                    <p class="footer-workshop-address">Unit 4, Abraxus Court,<br>Carnaby, Bridlington,<br>YO15 3QY</p>
+                </div>
+                <p class="footer-legal-note">MS Gates is a trading brand operated by Buzzwind Ltd.</p>
+                <div class="footer-company-info">
+                    <p><strong>Company No:</strong> 16249284</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-inner">
+                <div class="footer-legal-links">
+                    <a href="../privacy/">Privacy Policy</a>
+                    <a href="../terms/">Terms &amp; Conditions</a>
+                       <a href="../warranty/">Warranty</a>
+                    <a href="../cookies/">Cookies Policy</a>
+                </div>
+                <div class="footer-copy">© 2025 Buzzwind. All rights reserved.</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MOBILE STICKY CTA -->
+    <div class="mobile-sticky-cta">
+        <a href="../contact/" class="btn btn-accent btn-full">Get Help With My Gate</a>
+    </div>
+
+    <!-- WHATSAPP FLOAT -->
+    <a href="https://wa.me/447950695780" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+<!-- ========================================================
+     PROMO POPUP — 10% OFF lead capture (+ reopen tab)
+     ======================================================== -->
+<div class="promo-popup-overlay" id="promoPopupOverlay" role="dialog" aria-modal="true" aria-labelledby="promoPopupTitle" aria-describedby="promoPopupDesc" hidden>
+    <div class="promo-popup" role="document">
+        <button type="button" class="promo-popup-close" id="promoPopupClose" aria-label="Close offer">&times;</button>
+
+        <!-- STATE 1: Offer + email form -->
+        <div class="promo-popup-body" id="promoPopupForm">
+            <span class="promo-popup-badge">Limited Time Offer</span>
+            <h2 class="promo-popup-title" id="promoPopupTitle">10% OFF<br><span>All Gate Styles</span></h2>
+            <p class="promo-popup-desc" id="promoPopupDesc">
+                Save up to <strong>£750</strong> on your made-to-measure gate.
+                Enter your email to get your exclusive discount code.
+            </p>
+
+            <div class="promo-popup-field">
+                <input type="email" class="promo-popup-input" id="promoEmail"
+                       placeholder="your@email.com" autocomplete="email"
+                       aria-label="Email address" inputmode="email">
+                <div class="promo-popup-error" id="promoEmailError" hidden>Please enter a valid email address.</div>
+            </div>
+
+            <button type="button" class="promo-popup-submit" id="promoSubmit">Get My 10% Discount</button>
+
+            <p class="promo-popup-fineprint">
+                ⏳ Limited time only · Limited spots available.<br>
+                No spam — your code is sent straight to your inbox.
+            </p>
+        </div>
+
+        <!-- STATE 2: Success -->
+        <div class="promo-popup-success" id="promoPopupSuccess" hidden>
+            <div class="promo-popup-success-icon" aria-hidden="true">✓</div>
+            <h2 class="promo-popup-title">Check your inbox!</h2>
+            <p class="promo-popup-desc">
+                Thanks — we've received your request. Your exclusive <strong>10% discount code</strong>
+                is on its way to your email. (Please check your spam folder if you don't see it.)
+            </p>
+            <button type="button" class="promo-popup-submit" id="promoSuccessClose">Start Configuring</button>
+        </div>
+    </div>
+</div>
+
+<!-- Reopen tab — appears after the popup is dismissed -->
+<button type="button" class="promo-reopen-tab" id="promoReopenTab" aria-label="Reopen 10% off offer" hidden>
+    <span class="promo-reopen-percent">10%</span>
+    <span class="promo-reopen-text">OFF</span>
+</button>
+
+<style>
+    .promo-popup-overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        background: rgba(15, 23, 42, 0.72);
+        backdrop-filter: blur(4px);
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+    .promo-popup-overlay.show { opacity: 1; }
+    .promo-popup-overlay[hidden] { display: none; }
+
+    .promo-popup {
+        position: relative;
+        width: 100%;
+        max-width: 440px;
+        background: #ffffff;
+        border-radius: 18px;
+        padding: 40px 32px 28px;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+        text-align: center;
+        transform: translateY(16px) scale(0.98);
+        transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+        border-top: 5px solid var(--accent, #c8a24a);
+    }
+    .promo-popup-overlay.show .promo-popup { transform: translateY(0) scale(1); }
+
+    .promo-popup-close {
+        position: absolute;
+        top: 12px;
+        right: 14px;
+        width: 34px;
+        height: 34px;
+        border: none;
+        background: transparent;
+        font-size: 28px;
+        line-height: 1;
+        color: #94a3b8;
+        cursor: pointer;
+        border-radius: 8px;
+        transition: background 0.2s, color 0.2s;
+    }
+    .promo-popup-close:hover { background: #f1f5f9; color: #475569; }
+
+    .promo-popup-badge {
+        display: inline-block;
+        background: #fef3c7;
+        color: #92400e;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        padding: 6px 14px;
+        border-radius: 999px;
+        margin-bottom: 16px;
+    }
+
+    .promo-popup-title {
+        font-family: 'Playfair Display', Georgia, serif;
+        font-size: 38px;
+        line-height: 1.05;
+        font-weight: 700;
+        color: #0f172a;
+        margin: 0 0 14px;
+    }
+    .promo-popup-title span { color: var(--accent-dark, #a8863a); }
+
+    .promo-popup-desc {
+        font-size: 15.5px;
+        line-height: 1.5;
+        color: #475569;
+        margin: 0 0 22px;
+    }
+    .promo-popup-desc strong { color: #0f172a; }
+
+    .promo-popup-field { margin-bottom: 14px; }
+
+    .promo-popup-input {
+        width: 100%;
+        padding: 14px 16px;
+        font-size: 16px;
+        border: 1.5px solid #cbd5e1;
+        border-radius: 10px;
+        outline: none;
+        transition: border-color 0.2s, box-shadow 0.2s;
+        text-align: center;
+    }
+    .promo-popup-input:focus {
+        border-color: var(--accent, #c8a24a);
+        box-shadow: 0 0 0 3px rgba(200, 162, 74, 0.18);
+    }
+    .promo-popup-input.invalid {
+        border-color: #dc2626;
+        box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12);
+    }
+
+    .promo-popup-error {
+        margin-top: 7px;
+        font-size: 13px;
+        color: #b91c1c;
+        font-weight: 600;
+    }
+
+    .promo-popup-submit {
+        width: 100%;
+        padding: 15px 20px;
+        font-size: 16px;
+        font-weight: 700;
+        color: #fff;
+        background: var(--accent, #c8a24a);
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: background 0.2s, transform 0.15s;
+    }
+    .promo-popup-submit:hover { background: var(--accent-dark, #a8863a); }
+    .promo-popup-submit:active { transform: scale(0.985); }
+    .promo-popup-submit:disabled { opacity: 0.65; cursor: default; }
+
+    .promo-popup-fineprint {
+        margin: 16px 0 0;
+        font-size: 12.5px;
+        line-height: 1.5;
+        color: #94a3b8;
+    }
+
+    .promo-popup-success-icon {
+        width: 64px;
+        height: 64px;
+        margin: 0 auto 18px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 34px;
+        font-weight: 700;
+        color: #fff;
+        background: #16a34a;
+        border-radius: 50%;
+    }
+
+    /* Reopen tab — fixed to left edge, vertically centred */
+  /* Reopen tab — fixed to left edge, vertically centred */
+    .promo-reopen-tab {
+        position: fixed;
+        left: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 9998;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
+        width: 52px;
+        padding: 12px 6px;
+        border: none;
+        border-radius: 0 12px 12px 0;
+        background: #dc2626;
+        color: #fff;
+        cursor: pointer;
+        box-shadow: 3px 4px 14px rgba(220, 38, 38, 0.4);
+        transition: background 0.2s, padding-left 0.2s;
+        animation:
+            promoTabIn 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+            promoTabPulse 2.4s ease-in-out 0.6s infinite;
+    }
+    .promo-reopen-tab:hover {
+        background: #b91c1c;
+        padding-left: 10px;
+        animation-play-state: running, paused;
+    }
+    .promo-reopen-tab[hidden] { display: none; }
+    .promo-reopen-percent { font-size: 18px; font-weight: 800; line-height: 1; }
+    .promo-reopen-text { font-size: 11px; font-weight: 700; letter-spacing: 0.05em; }
+
+    @keyframes promoTabIn {
+        from { transform: translate(-100%, -50%); }
+        to   { transform: translate(0, -50%); }
+    }
+    @keyframes promoTabPulse {
+        0%, 100% { box-shadow: 3px 4px 14px rgba(220, 38, 38, 0.4); }
+        50%      { box-shadow: 3px 4px 14px rgba(220, 38, 38, 0.4), 0 0 0 8px rgba(220, 38, 38, 0.16); }
+    }
+
+    @media (max-width: 480px) {
+        .promo-popup { padding: 34px 22px 24px; }
+        .promo-popup-title { font-size: 32px; }
+        .promo-reopen-tab { width: 46px; bottom: 88px; top: auto; transform: none; animation: none; border-radius: 0 10px 10px 0; }
+        .promo-reopen-tab:hover { padding-left: 6px; }
+    }
+</style>
+
+<script>
+(function () {
+    'use strict';
+
+    var KEY_DISMISSED = 'msg_promo_15off_dismissed'; // popup closed, tab visible
+    var KEY_CONVERTED = 'msg_promo_15off_done';       // email sent — gone for good
+    var DELAY_MS = 6000;
+    var PROMO_WEBHOOK = 'https://hook.eu1.make.com/nkw8l8bd9sp7ocoqeu33oou7oedrkf4i';
+    var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    function getFlag(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+    function setFlag(k) { try { localStorage.setItem(k, Date.now().toString()); } catch (e) {} }
+
+    // Email already captured → do nothing at all
+    if (getFlag(KEY_CONVERTED)) return;
+
+    var overlay      = document.getElementById('promoPopupOverlay');
+    var closeBtn     = document.getElementById('promoPopupClose');
+    var formState    = document.getElementById('promoPopupForm');
+    var successState = document.getElementById('promoPopupSuccess');
+    var emailInput   = document.getElementById('promoEmail');
+    var emailError   = document.getElementById('promoEmailError');
+    var submitBtn    = document.getElementById('promoSubmit');
+    var successClose = document.getElementById('promoSuccessClose');
+    var reopenTab    = document.getElementById('promoReopenTab');
+
+    if (!overlay) return;
+
+    var lastFocused = null;
+    var openTimer = null;
+
+    function openPopup() {
+        lastFocused = document.activeElement;
+        reopenTab.hidden = true;
+        overlay.hidden = false;
+        void overlay.offsetWidth; // reflow → transition
+        overlay.classList.add('show');
+        document.body.style.overflow = 'hidden';
+        setTimeout(function () { emailInput && emailInput.focus(); }, 320);
+        document.addEventListener('keydown', onKeydown);
+    }
+
+    function hidePopup(showTab) {
+        overlay.classList.remove('show');
+        document.body.style.overflow = '';
+        document.removeEventListener('keydown', onKeydown);
+        setTimeout(function () { overlay.hidden = true; }, 300);
+        if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+        if (showTab) reopenTab.hidden = false;
+    }
+
+    // Dismiss = close popup but keep the reopen tab available
+    function dismissPopup() {
+        setFlag(KEY_DISMISSED);
+        hidePopup(true);
+    }
+
+    function onKeydown(e) {
+        if (e.key === 'Escape') { dismissPopup(); return; }
+        if (e.key === 'Tab') trapFocus(e);
+    }
+
+    function trapFocus(e) {
+        var focusable = overlay.querySelectorAll(
+            'button:not([hidden]), input:not([hidden]), [tabindex]:not([tabindex="-1"])'
+        );
+        var visible = Array.prototype.filter.call(focusable, function (el) {
+            return el.offsetParent !== null;
+        });
+        if (!visible.length) return;
+        var first = visible[0];
+        var last = visible[visible.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+            e.preventDefault(); last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+            e.preventDefault(); first.focus();
+        }
+    }
+
+    function showError(msg) {
+        emailInput.classList.add('invalid');
+        emailError.textContent = msg || 'Please enter a valid email address.';
+        emailError.hidden = false;
+    }
+    function clearError() {
+        emailInput.classList.remove('invalid');
+        emailError.hidden = true;
+    }
+
+    async function submitEmail() {
+        var email = (emailInput.value || '').trim();
+        if (!EMAIL_RE.test(email)) { showError(); emailInput.focus(); return; }
+        clearError();
+
+        submitBtn.disabled = true;
+        var originalText = submitBtn.textContent;
+        submitBtn.textContent = 'Sending…';
+
+        try {
+            var formData = new FormData();
+            formData.append('email', email);
+            formData.append('source', 'msgates');
+            formData.append('form_type', 'promo_signup');
+            formData.append('promo', '10OFF');
+            formData.append('submittedAt', new Date().toISOString());
+            formData.append('pageUrl', window.location.href);
+            formData.append('referrer', document.referrer || '');
+
+            var response = await fetch(PROMO_WEBHOOK, { method: 'POST', body: formData });
+            if (!response.ok) throw new Error('Webhook responded with ' + response.status);
+
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({
+                event: 'generate_lead',
+                lead_type: 'promo_signup',
+                form_id: 'promoPopup'
+            });
+
+            setFlag(KEY_CONVERTED);   // gone for good — tab won't return
+            reopenTab.hidden = true;
+            formState.hidden = true;
+            successState.hidden = false;
+            setTimeout(function () { successClose && successClose.focus(); }, 100);
+
+        } catch (err) {
+            console.error('Promo signup failed:', err);
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalText;
+            showError('Something went wrong. Please try again.');
+        }
+    }
+
+    // After a successful submit, the "Start Configuring" button just closes everything
+    function closeAfterSuccess() {
+        hidePopup(false);   // no tab — converted
+    }
+
+    // Events
+    closeBtn.addEventListener('click', dismissPopup);
+    overlay.addEventListener('click', function (e) {
+        if (e.target === overlay) {
+            // If still on the form, dismissing keeps the tab; if on success, just close
+            if (!successState.hidden) closeAfterSuccess();
+            else dismissPopup();
+        }
+    });
+    submitBtn.addEventListener('click', submitEmail);
+    emailInput.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') submitEmail();
+    });
+    emailInput.addEventListener('input', function () {
+        if (emailInput.classList.contains('invalid')) clearError();
+    });
+    successClose.addEventListener('click', closeAfterSuccess);
+    reopenTab.addEventListener('click', openPopup);
+
+    // First load behaviour — TEMPORARILY DISABLED
+    return; // promo banner off — remove this line to re-enable
+})();
+</script>
+    <!-- TOAST CONTAINER -->
+    <div class="config-toast-container" id="toastContainer"></div>
+<script>
+    // ==========================================================
+// ANALYTICS — GA4 diagnostic events for configurator
+// These events are for GA4 path analysis, not Google Ads primary conversions.
+// ==========================================================
+window.dataLayer = window.dataLayer || [];
+
+const analyticsFlags = {
+    viewConfiguratorSent: false,
+    lastGateStyleKey: null,
+    lastGateSystem: null,
+    lastGateSizeLabel: null,
+    lastPriceKey: null,
+    viewPriceTimer: null,
+    deliveryStepCompleted: false,
+};
+
+let gateSizeTimer = null;
+
+function pushConfiguratorEvent(eventName, params = {}) {
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+        event: eventName,
+        page_path: window.location.pathname,
+        ...params
+    });
+}
+
+function getGateAnalyticsPayload() {
+    const price = calculatePrice ? calculatePrice() : { totalPrice: 0 };
+
+    return {
+        gate_style: state.activeCardKey ? CARD_STYLE_MAP[state.activeCardKey]?.label || null : null,
+        gate_style_key: state.activeCardKey || null,
+        gate_system: state.gateSystem || null,
+        gate_width_m: state.gateWidthMm ? Number((state.gateWidthMm / 1000).toFixed(2)) : null,
+        gate_height_m: state.totalHeightMm ? Number((state.totalHeightMm / 1000).toFixed(2)) : null,
+        gate_size_label: state.gateWidthMm && state.totalHeightMm
+            ? `${(state.gateWidthMm / 1000).toFixed(2)}m x ${(state.totalHeightMm / 1000).toFixed(2)}m`
+            : null,
+        top_finish: state.topFinish || null,
+        operation_type: state.operationType || null,
+        opener_type: state.openerType || null,
+        fulfilment_method: state.fulfilmentMethod || null,
+        installation: state.installation || null,
+        price: price.totalPrice || 0,
+        currency: 'GBP'
+    };
+}
+
+function trackGateSizeAfterInput() {
+    clearTimeout(gateSizeTimer);
+
+    gateSizeTimer = setTimeout(() => {
+        if (!state.gateWidthMm || !state.totalHeightMm) return;
+
+        const sizeLabel = `${(state.gateWidthMm / 1000).toFixed(2)}m x ${(state.totalHeightMm / 1000).toFixed(2)}m`;
+
+        if (analyticsFlags.lastGateSizeLabel === sizeLabel) return;
+        analyticsFlags.lastGateSizeLabel = sizeLabel;
+
+        pushConfiguratorEvent('select_gate_size', {
+            gate_width_m: Number((state.gateWidthMm / 1000).toFixed(2)),
+            gate_height_m: Number((state.totalHeightMm / 1000).toFixed(2)),
+            gate_size_label: sizeLabel,
+            gate_style: state.activeCardKey ? CARD_STYLE_MAP[state.activeCardKey]?.label || null : null,
+            gate_style_key: state.activeCardKey || null,
+            gate_system: state.gateSystem || null
+        });
+    }, 800);
+}
+function trackViewPriceIfReady() {
+    if (
+        !analyticsFlags.deliveryStepCompleted ||
+        !state.activeCardKey ||
+        !state.gateSystem ||
+        !state.gateWidthMm ||
+        !state.totalHeightMm
+    ) return;
+
+    const payload = getGateAnalyticsPayload();
+
+    if (!payload.price || payload.price <= 0) return;
+
+    const priceKey = JSON.stringify({
+        gate_style_key: payload.gate_style_key,
+        gate_system: payload.gate_system,
+        gate_width_m: payload.gate_width_m,
+        gate_height_m: payload.gate_height_m,
+        fulfilment_method: payload.fulfilment_method,
+        installation: payload.installation,
+        price: payload.price
+    });
+
+    if (analyticsFlags.lastPriceKey === priceKey) return;
+
+    analyticsFlags.lastPriceKey = priceKey;
+    pushConfiguratorEvent('view_price', payload);
+}
+
+    // ==========================================================
+    // MOBILE MENU
+    // ==========================================================
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navMenu = document.querySelector('.nav-menu');
+    const navActions = document.querySelector('.nav-actions');
+    if (menuToggle) {
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navMenu.classList.toggle('mobile-open');
+            navActions.classList.toggle('mobile-open');
+            document.body.classList.toggle('menu-open');
+        });
+    }
+
+    // ==========================================================
+    // CARD → CONFIGURATOR MAPPING
+    // ==========================================================
+    const CARD_STYLE_MAP = {
+        'vertical-bars':        { base: 'Vertical Metal Bars',     label: 'Vertical Bars',        note: 'Classic steel bar infill' },
+        'palisade':             { base: 'Vertical Metal Bars',     label: 'Palisade',             note: 'Triple-pointed pales' },
+        'bars-and-composite':   { base: 'Bars and Composite',      label: 'Bars & Composite',     note: 'Premium mix design' },
+        'vertical-composite':   { base: 'Composite Infill',        label: 'Vertical Composite',   note: 'Wood-effect vertical slats' },
+        'horizontal-composite': { base: 'Composite Infill',        label: 'Horizontal Composite', note: 'Wood-effect horizontal slats' },
+        'horizontal-panels':    { base: 'Horizontal Metal Infill', label: 'Horizontal Panels',    note: 'Solid steel louvre panels' }
+    };
+
+    document.querySelectorAll('[data-configure]').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const key = btn.dataset.configure;
+            applyCardStyle(key, true);
+        });
+    });
+
+    function applyCardStyle(key, scroll) {
+        const mapping = CARD_STYLE_MAP[key];
+        if (!mapping) return;
+
+        document.getElementById('configuringName').textContent = mapping.label;
+        document.getElementById('configuringNote').textContent = '— ' + mapping.note;
+
+        const styleCard = document.querySelector(`#gateStyleOptions [data-value="${mapping.base}"]`);
+        if (styleCard) selectGateStyle(styleCard);
+
+        // Remember which card the customer chose — drives final preview image folder
+       state.activeCardKey = key;
+        applyTopFinishVisibility(key);
+        updatePreviewImage();
+
+        if (scroll && analyticsFlags.lastGateStyleKey !== key) {
+         analyticsFlags.lastGateStyleKey = key;        
+        pushConfiguratorEvent('select_gate_style', {
+        gate_style: mapping.label,
+        gate_style_key: key
+    });
+}
+
+        if (scroll) {
+            const target = document.getElementById('configurator');
+            const headerH = 108;
+            const y = target.getBoundingClientRect().top + window.pageYOffset - headerH;
+            window.scrollTo({ top: y, behavior: 'smooth' });
+        }
+    }
+
+    // ==========================================================
+    // CONFIGURATOR - CONSTANTS
+    // ==========================================================
+    const COLOUR_MAP = {
+        'Black': '#1A1A1A', 'Green': '#2D5016', 'Grey': '#6B7280',
+        'Silver': '#C0C0C0', 'Brown': '#5C3A1E', 'White': '#F0F0F0',
+        'Slate Grey': '#4A5568', 'Mocha': '#8B6F47', 'Sand': '#C2B280',
+        'Light Brown': '#A0826D'
+    };
+    const FRAME_COLOURS = ['Black','Green','Grey','Silver','Brown','White'];
+    const COMPOSITE_COLOURS = ['Black','Slate Grey','Brown','Mocha','Sand','Light Brown'];
+    const HMETAL_COLOURS = ['Black','Grey','Brown','Mesh 358','Mesh 868'];
+
+    // Map configurator card key → folder name for product preview
+    const STYLE_TO_FOLDER = {
+        'vertical-bars':        'vertical-bars',
+        'palisade':             'palisade',
+        'bars-and-composite':   'bars-and-composite',
+        'vertical-composite':   'vertical-composite',
+        'horizontal-composite': 'horizontal-composite',
+        'horizontal-panels':    'horizontal-panels'
+    };
+
+    // Map colour name → file slug
+    const COLOUR_TO_SLUG = {
+        'Black': 'black', 'Green': 'green', 'Grey': 'grey',
+        'Silver': 'silver', 'Brown': 'brown', 'White': 'white',
+        'Slate Grey': 'slate-grey', 'Mocha': 'mocha',
+        'Sand': 'sand', 'Light Brown': 'light-brown'
+    };
+
+    // ==========================================================
+    // PRICING
+    //  - Base price covers gates up to 3500mm wide × 1600mm tall
+    //  - Larger dimensions add steps of 250mm (width) / 200mm (height)
+    //  - Custom dimensions are billed by next-higher step (ceil)
+    // ==========================================================
+    const PRICING = {
+        basePrices: {
+            'Vertical Metal Bars':    2510,
+            'Composite Infill':       2810,
+            'Horizontal Metal Infill': 3070,
+            'Bars and Composite':     3290
+        },
+        trackedDiscount: 400,
+        baseWidthMm: 3500,
+        baseHeightMm: 1600,
+        widthStepMm: 250,
+        heightStepMm: 200,
+        widthStepPrice: 165,
+        heightStepPrice: 110,
+        topFinish: { 'Plain Top': 0, 'Spikes': 120, 'Spear Tops': 160 },
+        manual: { 'Without Lock': 0, 'With Lock': 85 },
+        opener: { 'Standard Opener': 750, 'Premium Opener': 1100 },
+        entryAccess: { 'Keypad': 120, 'Audio Intercom': 680, 'Video Intercom': 450 },
+        exitAccess: { 'Keypad': 120, 'Induction Loop': 560 },
+        remoteUnit: 35,
+        safety: { 'Additional Photocell Line': 95, 'Safe Edge 1 Set (3 pcs)': 430, 'Safe Edge 2 Sets (6 pcs)': 680 },
+        installation: [
+            { min: 3000, max: 6000, price: 450 },
+            { min: 6001, max: 7000, price: 650 },
+            { min: 7001, max: 8000, price: 850 }
+        ],
+        delivery: [
+            { name: 'Up to 100 miles', min: 0, max: 100, price: 180 },
+            { name: '101 to 150 miles', min: 101, max: 150, price: 240 },
+            { name: '151 to 200 miles', min: 151, max: 200, price: 280 },
+            { name: '201 to 250 miles', min: 201, max: 250, price: 320 },
+            { name: '251 to 300 miles', min: 251, max: 300, price: 400 }
+        ],
+        oversizedTransport: { minWidthMm: 6750, maxWidthMm: 8000, surcharge: 150 }
+    };
+
+    // Dimension limits (mm)
+    const WIDTH_MIN_MM = 3000;
+    const WIDTH_MAX_MM = 8000;
+    const HEIGHT_MIN_MM = 1000;
+    const HEIGHT_MAX_MM = 2400;
+    const INSTALL_MAX_MILES = 250;
+
+    const WEIGHT_PER_M2 = {
+        'Vertical Metal Bars':    22,
+        'Composite Infill':       28,
+        'Horizontal Metal Infill': 25,
+        'Bars and Composite':     26
+    };
+    const OPENER_WEIGHT = { 'Standard Opener': 15, 'Premium Opener': 25 };
+
+    // Styles that use dual colour (frame + infill)
+    const DUAL_COLOUR_STYLES = ['Composite Infill', 'Horizontal Metal Infill', 'Bars and Composite'];
+
+    // ==========================================================
+    // STATE
+    //  gateWidthMm / totalHeightMm = customer's actual dimensions (visible)
+    //  billedWidthMm / billedHeightMm = dimensions used for pricing (ceil to step)
+    // ==========================================================
+    const state = {
+        gateSystem: null,
+        gateStyle: null,
+        gateWidthMm: null, totalHeightMm: null,
+        billedWidthMm: null, billedHeightMm: null,
+        topFinish: 'Plain Top',
+        operationType: null, manualLockOption: null, openerType: null,
+        entryAccess: [], exitAccess: [], additionalRemoteControls: 0, safetyFeatures: [],
+        gateColour: null, frameColour: null, frameOtherText: '',
+        infillStyle: '3D Wood Effect', infillColour: null,
+        activeCardKey: 'vertical-bars',
+        sizeUnit: 'm', // 'm' | 'mm' | 'ftin'
+        installation: 'Without Installation', fulfilmentMethod: 'Collection',
+        deliveryPostcode: '', deliveryBand: null, deliveryDistanceMiles: null,
+        deliveryPrice: 0, foundationConfirmed: false
+    };
+    let breakdownVisible = false;
+
+    // ==========================================================
+    // INIT
+    // ==========================================================
+    document.addEventListener('DOMContentLoaded', () => {
+    applyCardStyle('vertical-bars', false);
+    document.getElementById('accessoriesCard').classList.add('config-hidden');
+    updateCardLocks();
+    updateSummary();
+    updatePreviewImage();
+
+    const configurator = document.getElementById('configurator');
+
+    if (configurator && 'IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !analyticsFlags.viewConfiguratorSent) {
+                    analyticsFlags.viewConfiguratorSent = true;
+                    pushConfiguratorEvent('view_configurator');
+                    observer.disconnect();
+                }
+            });
+        }, { threshold: 0.35 });
+
+        observer.observe(configurator);
+    }
+});
+
+    // ==========================================================
+    // DIMENSION HELPERS — metres in, mm out, ceil to step for pricing
+    // ==========================================================
+    function metresToMm(value) {
+        const num = parseFloat(value);
+        if (isNaN(num)) return null;
+        return Math.round(num * 1000);
+    }
+
+    // Parse the millimetre input, snapping to the nearest 10 mm step
+    function mmInputToMm(value) {
+        const num = parseFloat(value);
+        if (isNaN(num)) return null;
+        return Math.round(num / 10) * 10;
+    }
+
+    // Convert feet + inches to millimetres (either field may be blank → treated as 0)
+    function ftinToMm(ft, inch) {
+        const f = parseFloat(ft);
+        const i = parseFloat(inch);
+        const fNum = isNaN(f) ? 0 : f;
+        const iNum = isNaN(i) ? 0 : i;
+        if (ft === '' && inch === '' || (isNaN(f) && isNaN(i))) return null;
+        return Math.round((fNum * 12 + iNum) * 25.4);
+    }
+
+    // Split millimetres into { ft, in } for populating the ft/in fields
+    function mmToFtinParts(mm) {
+        const totalInches = mm / 25.4;
+        let feet = Math.floor(totalInches / 12);
+        let inches = Math.round(totalInches - feet * 12);
+        if (inches === 12) { feet += 1; inches = 0; }
+        return { ft: feet, in: inches };
+    }
+
+    function ceilToStep(mm, base, step) {
+        if (mm <= base) return base;
+        const overshoot = mm - base;
+        const steps = Math.ceil(overshoot / step);
+        return base + steps * step;
+    }
+
+    function mmToImperial(mm) {
+        const p = mmToFtinParts(mm);
+        return p.ft + "' " + p.in + '"';
+    }
+
+    // Range message + secondary hint, shown in the currently selected unit
+    function rangeMessage(minMm, maxMm) {
+        if (state.sizeUnit === 'mm') {
+            return '⚠ Allowed range: ' + minMm + ' – ' + maxMm + ' mm';
+        }
+        if (state.sizeUnit === 'ftin') {
+            return '⚠ Allowed range: ' + mmToImperial(minMm) + ' – ' + mmToImperial(maxMm);
+        }
+        return '⚠ Allowed range: ' + (minMm/1000).toFixed(2) + ' – ' + (maxMm/1000).toFixed(2) + ' m';
+    }
+
+    // Secondary hint = the value expressed in the "other" natural unit
+    function secondaryHint(mm) {
+        if (state.sizeUnit === 'ftin') {
+            return '≈ ' + (mm/1000).toFixed(2) + ' m';
+        }
+        if (state.sizeUnit === 'mm') {
+            return '≈ ' + (mm/1000).toFixed(2) + ' m (' + mmToImperial(mm) + ')';
+        }
+        return '≈ ' + mmToImperial(mm);
+    }
+
+    function updateImperialHint(inputEl, hintEl, mm, minMm, maxMm) {
+        if (mm === null || isNaN(mm)) {
+            hintEl.textContent = '';
+            hintEl.classList.remove('invalid');
+            return;
+        }
+        if (mm < minMm || mm > maxMm) {
+            hintEl.textContent = rangeMessage(minMm, maxMm);
+            hintEl.classList.add('invalid');
+            return;
+        }
+        hintEl.textContent = secondaryHint(mm);
+        hintEl.classList.remove('invalid');
+    }
+
+    // ==========================================================
+    // ACCORDION
+    // ==========================================================
+    function toggleConfigSection(idx) {
+        if (window.innerWidth >= 1024) return;
+        const card = document.querySelector(`[data-section="${idx}"]`);
+        const header = card.querySelector('.config-section-header');
+        const content = card.querySelector('.config-section-body');
+        header.classList.toggle('open');
+        content.classList.toggle('collapsed');
+    }
+
+    function updateCardLocks() {
+        const allCards = document.querySelectorAll('.config-card[data-section]');
+        allCards.forEach(card => {
+            const idx = parseInt(card.dataset.section, 10);
+            if (idx === -1) {
+                card.classList.remove('config-locked');
+            } else {
+                card.classList.toggle('config-locked', !state.gateSystem);
+            }
+        });
+    }
+
+    // ==========================================================
+    // GATE SYSTEM (Step 00)
+    // ==========================================================
+    function selectGateSystem(el) {
+        clearSelection('gateSystemOptions');
+        el.classList.add('selected');
+        state.gateSystem = el.dataset.value;
+        if (analyticsFlags.lastGateSystem !== state.gateSystem) {
+        analyticsFlags.lastGateSystem = state.gateSystem;
+        pushConfiguratorEvent('select_gate_system', {
+        gate_system: state.gateSystem,
+        gate_style: state.activeCardKey ? CARD_STYLE_MAP[state.activeCardKey]?.label || null : null,
+        gate_style_key: state.activeCardKey || null
+    });
+}
+        document.getElementById('gateSystemInfo').classList.add('config-info-hidden');
+        updateCardLocks();
+        updateSummary();
+        updateStepDots();
+    }
+
+    // ==========================================================
+    // GATE STYLE
+    // ==========================================================
+    function selectGateStyle(el) {
+        clearSelection('gateStyleOptions');
+        el.classList.add('selected');
+        state.gateStyle = el.dataset.value;
+        state.gateColour = null;
+        state.frameColour = null;
+        state.infillColour = null;
+        state.frameOtherText = '';
+        renderColourOptions();
+        updateCompatibility();
+        updateSummary();
+        updateStepDots();
+        updatePreviewImage();
+    }
+
+    // ==========================================================
+    // COLOURS — STEP 5
+    // ==========================================================
+    function renderColourOptions() {
+        const placeholder = document.getElementById('colourPlaceholder');
+        const single = document.getElementById('singleColourSection');
+        const dual = document.getElementById('dualColourSection');
+        const infillStyle = document.getElementById('infillStyleSection');
+        placeholder.classList.add('config-hidden');
+
+        if (state.gateStyle === 'Vertical Metal Bars') {
+            single.classList.remove('config-hidden');
+            dual.classList.add('config-hidden');
+            renderSwatches('gateColourSwatches', FRAME_COLOURS, state.gateColour, c => {
+                state.gateColour = c;
+                renderColourOptions();
+                updateSummary();
+                updatePreviewImage();
+                updateStepDots();
+            });
+        } else if (state.gateStyle === 'Composite Infill' || state.gateStyle === 'Bars and Composite') {
+            // Composite-based styles (incl. Bars & Composite) — Composite panel colours
+            single.classList.add('config-hidden');
+            dual.classList.remove('config-hidden');
+            infillStyle.classList.remove('config-hidden');
+            document.getElementById('infillColourLabel').textContent = 'Composite Panel Colour';
+            if (!state.frameColour) state.frameColour = 'Black';
+            syncFrameOptionUI();
+            renderPanelCards('infillColourCards', COMPOSITE_COLOURS, 'composite', state.infillColour, c => {
+                state.infillColour = c;
+                renderColourOptions();
+                updateSummary();
+                updatePreviewImage();
+                updateStepDots();
+            });
+        } else if (state.gateStyle === 'Horizontal Metal Infill') {
+            single.classList.add('config-hidden');
+            dual.classList.remove('config-hidden');
+            infillStyle.classList.add('config-hidden');
+            document.getElementById('infillColourLabel').textContent = 'Metal Infill Colour';
+            if (!state.frameColour) state.frameColour = 'Black';
+            syncFrameOptionUI();
+            renderPanelCards('infillColourCards', HMETAL_COLOURS, 'metal', state.infillColour, c => {
+                state.infillColour = c;
+                renderColourOptions();
+                updateSummary();
+                updatePreviewImage();
+                updateStepDots();
+            });
+        }
+    }
+
+    function selectFrameColour(el, value) {
+        document.querySelectorAll('.config-frame-option').forEach(o => o.classList.remove('selected'));
+        el.classList.add('selected');
+        state.frameColour = value;
+        const otherInput = document.getElementById('frameOtherInput');
+        if (value === 'Other') {
+            otherInput.classList.remove('config-hidden');
+        } else {
+            otherInput.classList.add('config-hidden');
+            state.frameOtherText = '';
+            const tx = document.getElementById('frameOtherText');
+            if (tx) tx.value = '';
+        }
+        updateSummary();
+        updateStepDots();
+    }
+
+    function onFrameOtherInput(v) {
+        state.frameOtherText = v.trim();
+        updateSummary();
+    }
+
+    function syncFrameOptionUI() {
+        document.querySelectorAll('.config-frame-option').forEach(o => {
+            o.classList.toggle('selected', o.dataset.value === state.frameColour);
+        });
+        document.getElementById('frameOtherInput').classList.toggle('config-hidden', state.frameColour !== 'Other');
+    }
+
+    function renderSwatches(containerId, colours, selected, onClick) {
+        const container = document.getElementById(containerId);
+        container.innerHTML = '';
+        colours.forEach(c => {
+            const wrapper = document.createElement('div');
+            wrapper.className = 'config-swatch-wrap';
+            const swatch = document.createElement('div');
+            swatch.className = 'config-swatch' + (selected === c ? ' selected' : '');
+            swatch.style.backgroundColor = COLOUR_MAP[c];
+            if (c === 'White') swatch.style.border = '2px solid #999';
+            swatch.title = c;
+            swatch.setAttribute('role', 'button');
+            swatch.setAttribute('tabindex', '0');
+            swatch.setAttribute('aria-label', c);
+            swatch.onclick = () => onClick(c);
+            swatch.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onClick(c); } };
+            const label = document.createElement('span');
+            label.className = 'config-swatch-label';
+            label.textContent = c;
+            wrapper.appendChild(swatch);
+            wrapper.appendChild(label);
+            container.appendChild(wrapper);
+        });
+    }
+
+    function renderPanelCards(containerId, colours, panelType, selected, onClick) {
+        const container = document.getElementById(containerId);
+        container.className = 'config-panel-grid';
+        container.innerHTML = '';
+        colours.forEach(c => {
+            const slug = COLOUR_TO_SLUG[c] || c.toLowerCase().replace(/\s+/g, '-');
+            const card = document.createElement('div');
+            card.className = 'config-panel-card' + (selected === c ? ' selected' : '');
+            card.setAttribute('role', 'button');
+            card.setAttribute('tabindex', '0');
+            card.setAttribute('aria-label', c);
+            card.innerHTML = `
+                <div class="config-panel-card-image">
+                    <img src="../images/panels/${panelType}/${slug}.webp" alt="${c} panel" loading="lazy">
+                </div>
+                <div class="config-panel-card-label">${c}</div>
+            `;
+            card.onclick = () => onClick(c);
+            card.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onClick(c); } };
+            container.appendChild(card);
+        });
+    }
+
+    // ==========================================================
+    // SIZE — metres input → mm internal + billed mm via ceil
+    // ==========================================================
+    // Core: apply a width in mm to state + refresh everything (single source of truth)
+    function applyWidthMm(mm) {
+        const hint = document.getElementById('gateWidthImperial');
+        const input = document.getElementById('gateWidth');
+        if (mm === null) {
+            state.gateWidthMm = null;
+            state.billedWidthMm = null;
+            updateImperialHint(input, hint, null);
+        } else if (mm < WIDTH_MIN_MM || mm > WIDTH_MAX_MM) {
+            state.gateWidthMm = null;
+            state.billedWidthMm = null;
+            updateImperialHint(input, hint, mm, WIDTH_MIN_MM, WIDTH_MAX_MM);
+        } else {
+            state.gateWidthMm = mm;
+            state.billedWidthMm = ceilToStep(mm, PRICING.baseWidthMm, PRICING.widthStepMm);
+            updateImperialHint(input, hint, mm, WIDTH_MIN_MM, WIDTH_MAX_MM);
+        }
+        updateCompatibility();
+        updateInstallationPriceLabel();
+        updateSummary();
+        updateStepDots();
+        trackGateSizeAfterInput();
+        if (state.fulfilmentMethod === 'Delivery' && state.deliveryBand && state.deliveryBand !== 'Out of range') {
+            renderDeliveryAvailable();
+        }
+    }
+
+    function applyHeightMm(mm) {
+        const hint = document.getElementById('totalHeightImperial');
+        const input = document.getElementById('totalHeight');
+        if (mm === null) {
+            state.totalHeightMm = null;
+            state.billedHeightMm = null;
+            updateImperialHint(input, hint, null);
+        } else if (mm < HEIGHT_MIN_MM || mm > HEIGHT_MAX_MM) {
+            state.totalHeightMm = null;
+            state.billedHeightMm = null;
+            updateImperialHint(input, hint, mm, HEIGHT_MIN_MM, HEIGHT_MAX_MM);
+        } else {
+            state.totalHeightMm = mm;
+            state.billedHeightMm = ceilToStep(mm, PRICING.baseHeightMm, PRICING.heightStepMm);
+            updateImperialHint(input, hint, mm, HEIGHT_MIN_MM, HEIGHT_MAX_MM);
+        }
+        updateSummary();
+        updateStepDots();
+        trackGateSizeAfterInput();
+    }
+
+    // Parse the single (m or mm) input according to the active unit
+    function parseSingleInput(v) {
+        if (state.sizeUnit === 'mm') return mmInputToMm(v);
+        return metresToMm(v); // 'm'
+    }
+
+    // Handlers wired to the metric / mm single inputs
+    function onWidthChange(v) {
+        applyWidthMm(parseSingleInput(v));
+    }
+    function onHeightChange(v) {
+        applyHeightMm(parseSingleInput(v));
+    }
+
+    // Handlers wired to the feet+inches dual inputs
+    function onWidthFtinChange() {
+        const ft = document.getElementById('gateWidthFt').value;
+        const inch = document.getElementById('gateWidthIn').value;
+        applyWidthMm(ftinToMm(ft, inch));
+    }
+    function onHeightFtinChange() {
+        const ft = document.getElementById('totalHeightFt').value;
+        const inch = document.getElementById('totalHeightIn').value;
+        applyHeightMm(ftinToMm(ft, inch));
+    }
+
+    // Switch the measurement unit; re-express any current value in the new unit
+    function setSizeUnit(unit) {
+        if (unit === state.sizeUnit) return;
+        state.sizeUnit = unit;
+
+        // Toggle active button
+        document.querySelectorAll('#unitToggle .config-unit-btn').forEach(b => {
+            b.classList.toggle('active', b.dataset.unit === unit);
+        });
+
+        const wSingle = document.getElementById('gateWidth');
+        const hSingle = document.getElementById('totalHeight');
+        const wFtin   = document.getElementById('gateWidthFtin');
+        const hFtin   = document.getElementById('totalHeightFtin');
+        const wLabel  = document.getElementById('gateWidthLabel');
+        const hLabel  = document.getElementById('totalHeightLabel');
+
+        const isFtin = unit === 'ftin';
+
+        // Show/hide the relevant inputs
+        wSingle.classList.toggle('config-hidden', isFtin);
+        hSingle.classList.toggle('config-hidden', isFtin);
+        wFtin.classList.toggle('config-hidden', !isFtin);
+        hFtin.classList.toggle('config-hidden', !isFtin);
+
+        // Update labels + input attributes for the chosen unit
+        if (unit === 'm') {
+            wLabel.childNodes[0].nodeValue = 'Gate Width (m) ';
+            hLabel.childNodes[0].nodeValue = 'Total Height (m) ';
+            wSingle.step = '0.01'; wSingle.placeholder = 'e.g. 3.50'; wSingle.inputMode = 'decimal';
+            hSingle.step = '0.01'; hSingle.placeholder = 'e.g. 1.60'; hSingle.inputMode = 'decimal';
+        } else if (unit === 'mm') {
+            wLabel.childNodes[0].nodeValue = 'Gate Width (mm) ';
+            hLabel.childNodes[0].nodeValue = 'Total Height (mm) ';
+            wSingle.step = '10'; wSingle.placeholder = 'e.g. 3500'; wSingle.inputMode = 'numeric';
+            hSingle.step = '10'; hSingle.placeholder = 'e.g. 1600'; hSingle.inputMode = 'numeric';
+        } else {
+            wLabel.childNodes[0].nodeValue = 'Gate Width (ft / in) ';
+            hLabel.childNodes[0].nodeValue = 'Total Height (ft / in) ';
+        }
+
+        // Re-express the current width value in the new unit
+        if (state.gateWidthMm !== null) {
+            if (unit === 'm') {
+                wSingle.value = (state.gateWidthMm / 1000).toFixed(2);
+            } else if (unit === 'mm') {
+                wSingle.value = String(state.gateWidthMm);
+            } else {
+                const p = mmToFtinParts(state.gateWidthMm);
+                document.getElementById('gateWidthFt').value = p.ft;
+                document.getElementById('gateWidthIn').value = p.in;
+            }
+        }
+        // Re-express the current height value in the new unit
+        if (state.totalHeightMm !== null) {
+            if (unit === 'm') {
+                hSingle.value = (state.totalHeightMm / 1000).toFixed(2);
+            } else if (unit === 'mm') {
+                hSingle.value = String(state.totalHeightMm);
+            } else {
+                const p = mmToFtinParts(state.totalHeightMm);
+                document.getElementById('totalHeightFt').value = p.ft;
+                document.getElementById('totalHeightIn').value = p.in;
+            }
+        }
+
+        // Refresh the hints in the new unit (values unchanged in mm)
+        const wHint = document.getElementById('gateWidthImperial');
+        const hHint = document.getElementById('totalHeightImperial');
+        if (state.gateWidthMm !== null) updateImperialHint(wSingle, wHint, state.gateWidthMm, WIDTH_MIN_MM, WIDTH_MAX_MM);
+        else { wHint.textContent = ''; wHint.classList.remove('invalid'); }
+        if (state.totalHeightMm !== null) updateImperialHint(hSingle, hHint, state.totalHeightMm, HEIGHT_MIN_MM, HEIGHT_MAX_MM);
+        else { hHint.textContent = ''; hHint.classList.remove('invalid'); }
+    }
+
+    // ==========================================================
+    // TOP FINISH
+    // ==========================================================
+    function selectTopFinish(el) {
+        clearSelection('topFinishOptions');
+        el.classList.add('selected');
+        state.topFinish = el.dataset.value;
+        const info = document.getElementById('topFinishInfo');
+        info.classList.toggle('config-info-hidden', state.topFinish === 'Plain Top');
+        updateSummary();
+        updatePreviewImage();
+    }
+    function applyTopFinishVisibility(cardKey) {
+        const topFinishGroup = document.getElementById('topFinishOptions')?.closest('.config-field');
+        if (!topFinishGroup) return;
+
+        if (cardKey === 'palisade') {
+            topFinishGroup.classList.add('config-hidden');
+            state.topFinish = 'Plain Top';
+            clearSelection('topFinishOptions');
+            const plainBtn = document.querySelector('#topFinishOptions .config-option[data-value="Plain Top"]');
+            if (plainBtn) plainBtn.classList.add('selected');
+            document.getElementById('topFinishInfo').classList.add('config-info-hidden');
+        } else {
+            topFinishGroup.classList.remove('config-hidden');
+        }
+    }
+
+    // ==========================================================
+    // OPERATION
+    // ==========================================================
+    function selectOperation(el) {
+        clearSelection('operationOptions');
+        el.classList.add('selected');
+        state.operationType = el.dataset.value;
+        const manualOpts = document.getElementById('manualOptions');
+        const electricOpts = document.getElementById('electricOptions');
+        const remote = document.getElementById('remoteControlsSection');
+        const safety = document.getElementById('safetyFeaturesSection');
+
+        const accessoriesCard = document.getElementById('accessoriesCard');
+
+        if (state.operationType === 'Manual') {
+            manualOpts.classList.remove('config-hidden');
+            electricOpts.classList.add('config-hidden');
+            remote.classList.add('config-hidden');
+            safety.classList.add('config-hidden');
+            accessoriesCard.classList.add('config-hidden');
+            state.openerType = null;
+            state.additionalRemoteControls = 0;
+            state.safetyFeatures = [];
+            state.entryAccess = [];
+            state.exitAccess = [];
+            document.getElementById('remoteCount').textContent = '0';
+            clearChecked('entryAccessOptions');
+            clearChecked('exitAccessOptions');
+            clearChecked('safetyOptions');
+        } else {
+            manualOpts.classList.add('config-hidden');
+            electricOpts.classList.remove('config-hidden');
+            remote.classList.remove('config-hidden');
+            safety.classList.remove('config-hidden');
+            accessoriesCard.classList.remove('config-hidden');
+            state.manualLockOption = null;
+            clearSelection('manualOptions');
+        }
+        updateCompatibility();
+        updateSummary();
+        updateStepDots();
+    }
+    function selectManualLock(el) {
+        el.parentElement.querySelectorAll('.config-option').forEach(c => c.classList.remove('selected'));
+        el.classList.add('selected');
+        state.manualLockOption = el.dataset.value;
+        updateSummary();
+    }
+    function selectOpener(el) {
+        el.parentElement.querySelectorAll('.config-option').forEach(c => c.classList.remove('selected'));
+        el.classList.add('selected');
+        state.openerType = el.dataset.value;
+        updateCompatibility();
+        updateSummary();
+        updateStepDots();
+    }
+
+    // ==========================================================
+    // ACCESSORIES
+    // ==========================================================
+    function toggleCheck(el, field) {
+        const val = el.dataset.value;
+        el.classList.toggle('checked');
+        if (el.classList.contains('checked')) {
+            if (!state[field].includes(val)) state[field].push(val);
+        } else {
+            state[field] = state[field].filter(v => v !== val);
+        }
+        updateSummary();
+    }
+    function adjustRemotes(delta) {
+        state.additionalRemoteControls = Math.max(0, Math.min(20, state.additionalRemoteControls + delta));
+        document.getElementById('remoteCount').textContent = state.additionalRemoteControls;
+        updateSummary();
+    }
+    function updateInstallationVisibility() {
+        const section = document.getElementById('installationSection');
+        const warn = document.getElementById('installDistanceWarning');
+        const withInstallBtn = document.querySelector('#installationOptions .config-option[data-value="With Installation"]');
+
+        if (state.fulfilmentMethod === 'Collection') {
+            section.classList.add('config-hidden');
+            state.installation = 'Without Installation';
+            state.foundationConfirmed = false;
+            document.querySelectorAll('#installationOptions .config-option').forEach(c => c.classList.remove('selected'));
+            const defaultBtn = document.querySelector('#installationOptions .config-option[data-value="Without Installation"]');
+            if (defaultBtn) defaultBtn.classList.add('selected');
+            document.getElementById('installInfo').classList.add('config-info-hidden');
+            const fc = document.getElementById('foundationCheck'); if (fc) fc.checked = false;
+            return;
+        }
+
+        section.classList.remove('config-hidden');
+
+        // Flat-rate delivery: installation available everywhere, no distance limit
+        warn.classList.add('config-info-hidden');
+        if (withInstallBtn) withInstallBtn.classList.remove('disabled');
+    }
+
+    // ==========================================================
+    // INSTALLATION & DELIVERY
+    // ==========================================================
+    function selectInstallation(el) {
+        el.parentElement.querySelectorAll('.config-option').forEach(c => c.classList.remove('selected'));
+        el.classList.add('selected');
+        state.installation = el.dataset.value;
+        state.foundationConfirmed = false;
+        document.getElementById('foundationCheck').checked = false;
+        const info = document.getElementById('installInfo');
+        info.classList.toggle('config-info-hidden', state.installation !== 'With Installation');
+        updateSummary();
+        updateStepDots();
+    }
+    function onFoundationCheck() {
+        state.foundationConfirmed = document.getElementById('foundationCheck').checked;
+        updateCTAState();
+    }
+    function selectFulfilment(el) {
+        el.parentElement.querySelectorAll('.config-option').forEach(c => c.classList.remove('selected'));
+        el.classList.add('selected');
+        state.fulfilmentMethod = el.dataset.value;
+        const pcSection = document.getElementById('deliveryPostcodeSection');
+        if (state.fulfilmentMethod === 'Delivery') {
+            pcSection.classList.remove('config-hidden');
+        } else {
+            pcSection.classList.add('config-hidden');
+            state.deliveryPostcode = '';
+            state.deliveryBand = null;
+            state.deliveryDistanceMiles = null;
+            state.deliveryPrice = 0;
+            document.getElementById('deliveryResult').classList.add('config-info-hidden');
+        }
+            updateInstallationVisibility();
+            updateSummary();
+            updateStepDots();
+            analyticsFlags.deliveryStepCompleted = true;
+            trackViewPriceIfReady();
+    }
+    function onPostcodeInput(v) {
+        state.deliveryPostcode = v.trim().toUpperCase();
+        document.getElementById('postcodeError').classList.add('config-info-hidden');
+    }
+
+    // Transport pokazany na linii dostawy = pasmo dystansu + dopłata za dużą bramę (jeśli kwalifikuje)
+    function deliveryDisplayTotal() {
+        let amount = state.deliveryPrice || 0;
+        if (state.gateWidthMm
+            && state.gateWidthMm >= PRICING.oversizedTransport.minWidthMm
+            && state.gateWidthMm <= PRICING.oversizedTransport.maxWidthMm) {
+            amount += PRICING.oversizedTransport.surcharge;
+        }
+        return amount;
+    }
+    function renderDeliveryAvailable() {
+        const resEl = document.getElementById('deliveryResult');
+        if (!resEl) return;
+        resEl.innerHTML = `✓ Delivery available <span style="color:var(--accent-dark);font-weight:600;">+£${deliveryDisplayTotal()}</span>`;
+        resEl.classList.remove('config-info-warning', 'config-info-hidden');
+    }
+
+    // Flat-rate delivery: no distance API. Valid UK postcode -> fixed 280 GBP.
+    // Postcode is required for delivery (shipping address), but does not affect price.
+    function checkDelivery() {
+        const pc = state.deliveryPostcode;
+        const errEl = document.getElementById('postcodeError');
+        const resEl = document.getElementById('deliveryResult');
+
+        const ukRegex = /^[A-Z]{1,2}\d[\dA-Z]?\s?\d[A-Z]{2}$/;
+        if (!ukRegex.test(pc)) {
+            errEl.textContent = 'Please enter a valid UK postcode (e.g. HU1 1AA).';
+            errEl.classList.remove('config-info-hidden');
+            resEl.classList.add('config-info-hidden');
+            state.deliveryBand = null; state.deliveryDistanceMiles = null; state.deliveryPrice = 0;
+            updateInstallationVisibility();
+            updateSummary();
+            updateStepDots();
+            return;
+        }
+        errEl.classList.add('config-info-hidden');
+
+        // Flat rate - available everywhere, no distance limit
+        state.deliveryBand = 'Flat rate';
+        state.deliveryDistanceMiles = null;
+        state.deliveryPrice = 280;
+
+        renderDeliveryAvailable();
+        updateInstallationVisibility();
+        updateSummary();
+        updateStepDots();
+        showToast('Delivery cost applied', 'info');
+    }
+    function updateInstallationPriceLabel() {
+        const label = document.getElementById('installPriceLabel');
+        if (state.gateWidthMm) {
+            const band = PRICING.installation.find(b => state.gateWidthMm >= b.min && state.gateWidthMm <= b.max);
+            label.textContent = band ? '+£' + band.price : '';
+        } else {
+            label.textContent = '';
+        }
+    }
+
+    // ==========================================================
+    // COMPATIBILITY
+    // ==========================================================
+    function updateCompatibility() {
+        const warn = document.getElementById('openerWarning');
+        const warnText = document.getElementById('openerWarningText');
+        if (state.operationType === 'Electric' && state.gateWidthMm && state.gateWidthMm > 6000) {
+            const stdBtn = document.querySelector('#electricOptions .config-option[data-value="Standard Opener"]');
+            if (stdBtn) {
+                stdBtn.classList.add('disabled');
+                if (state.openerType === 'Standard Opener') {
+                    state.openerType = 'Premium Opener';
+                    document.querySelector('#electricOptions .config-option[data-value="Standard Opener"]').classList.remove('selected');
+                    document.querySelector('#electricOptions .config-option[data-value="Premium Opener"]').classList.add('selected');
+                }
+            }
+            warn.classList.remove('config-info-hidden');
+            warnText.textContent = 'Standard Opener not available above 6000mm. Premium Opener auto-selected.';
+        } else {
+            const stdBtn = document.querySelector('#electricOptions .config-option[data-value="Standard Opener"]');
+            if (stdBtn) stdBtn.classList.remove('disabled');
+            warn.classList.add('config-info-hidden');
+        }
+    }
+
+    // ==========================================================
+    // PRICING — uses BILLED dimensions, not customer-entered ones
+    // ==========================================================
+    function calculatePrice() {
+       const bd = { basePrice:0, topFinishPrice:0, operationPrice:0, entryAccessPrice:0, exitAccessPrice:0,
+                     remoteControlsPrice:0, safetyFeaturesPrice:0, installationPrice:0, deliveryPrice:0, transportSurchargePrice:0, totalPrice:0 };
+        if (state.gateStyle && state.billedWidthMm && state.billedHeightMm) {
+            const base = PRICING.basePrices[state.gateStyle] || 0;
+            const ws = Math.max(0, (state.billedWidthMm - PRICING.baseWidthMm) / PRICING.widthStepMm);
+            const hs = Math.max(0, (state.billedHeightMm - PRICING.baseHeightMm) / PRICING.heightStepMm);
+            bd.basePrice = Math.round(base + ws * PRICING.widthStepPrice + hs * PRICING.heightStepPrice);
+            // Tracked sliding gate is £400 cheaper than the Cantilever reference price
+            if (state.gateSystem === 'Tracked Sliding Gate') {
+                bd.basePrice = Math.max(0, bd.basePrice - PRICING.trackedDiscount);
+            }
+        }
+        bd.topFinishPrice = PRICING.topFinish[state.topFinish] || 0;
+        if (state.operationType === 'Manual' && state.manualLockOption) bd.operationPrice = PRICING.manual[state.manualLockOption] || 0;
+        else if (state.operationType === 'Electric' && state.openerType) bd.operationPrice = PRICING.opener[state.openerType] || 0;
+        state.entryAccess.forEach(a => bd.entryAccessPrice += PRICING.entryAccess[a] || 0);
+        state.exitAccess.forEach(a => bd.exitAccessPrice += PRICING.exitAccess[a] || 0);
+        bd.remoteControlsPrice = state.additionalRemoteControls * PRICING.remoteUnit;
+        state.safetyFeatures.forEach(s => bd.safetyFeaturesPrice += PRICING.safety[s] || 0);
+        if (state.installation === 'With Installation' && state.gateWidthMm) {
+            const band = PRICING.installation.find(b => state.gateWidthMm >= b.min && state.gateWidthMm <= b.max);
+            bd.installationPrice = band ? band.price : 0;
+        }
+        bd.deliveryPrice = state.deliveryPrice;
+        if (state.fulfilmentMethod === 'Delivery' && state.deliveryBand && state.deliveryBand !== 'Out of range'
+            && state.gateWidthMm
+            && state.gateWidthMm >= PRICING.oversizedTransport.minWidthMm
+            && state.gateWidthMm <= PRICING.oversizedTransport.maxWidthMm) {
+            bd.transportSurchargePrice = PRICING.oversizedTransport.surcharge;
+        }
+        bd.totalPrice = Object.values(bd).reduce((a, b) => a + b, 0);
+        return bd;
+    }
+    function calculateWeight() {
+        if (!state.gateStyle || !state.gateWidthMm || !state.totalHeightMm) return null;
+        const total = state.gateWidthMm * 1.35;
+        const area = (total / 1000) * (state.totalHeightMm / 1000);
+        let w = area * (WEIGHT_PER_M2[state.gateStyle] || 25);
+        if (state.openerType) w += OPENER_WEIGHT[state.openerType] || 0;
+        return Math.round(w);
+    }
+    function calculateTransportLength() {
+        if (!state.gateWidthMm) return null;
+        return Math.round(state.gateWidthMm * 1.35 + 200);
+    }
+    function calculateLeadTime() {
+        let w = '4–6 weeks';
+        if (state.installation === 'With Installation') w = '5–7 weeks';
+        if (state.openerType === 'Premium Opener') w = '5–7 weeks';
+        return w;
+    }
+
+    // ==========================================================
+    // SUMMARY — shows customer-entered dimensions (m + ft/in)
+    // ==========================================================
+    function updateSummary() {
+        const p = calculatePrice();
+        const wt = calculateWeight();
+        const len = calculateTransportLength();
+        const lead = calculateLeadTime();
+
+        animatePrice('summaryTotal', p.totalPrice);
+        document.getElementById('summaryWeight').textContent = wt ? wt + ' kg' : '—';
+        document.getElementById('summaryLength').textContent = len ? (len/1000).toFixed(1) + ' m' : '—';
+        document.getElementById('summaryLead').textContent = state.gateStyle ? lead : '—';
+
+        const lines = [];
+        if (state.gateSystem) lines.push(sLine('System', state.gateSystem));
+        if (state.gateStyle) lines.push(sLine('Gate Style', state.gateStyle));
+        if (state.gateWidthMm) lines.push(sLine('Width', (state.gateWidthMm/1000).toFixed(2) + ' m (' + mmToImperial(state.gateWidthMm) + ')'));
+        if (state.totalHeightMm) lines.push(sLine('Height', (state.totalHeightMm/1000).toFixed(2) + ' m (' + mmToImperial(state.totalHeightMm) + ')'));
+        if (state.topFinish) lines.push(sLine('Top Finish', state.topFinish));
+        if (state.operationType) {
+            let txt = state.operationType;
+            if (state.operationType === 'Manual' && state.manualLockOption) txt += ' — ' + state.manualLockOption;
+            if (state.operationType === 'Electric' && state.openerType) txt += ' — ' + state.openerType;
+            lines.push(sLine('Operation', txt));
+        }
+        if (state.entryAccess.length) lines.push(sLine('Entry Access', state.entryAccess.join(', ')));
+        if (state.exitAccess.length) lines.push(sLine('Exit Access', state.exitAccess.join(', ')));
+        if (state.additionalRemoteControls > 0) lines.push(sLine('Remote Controls', state.additionalRemoteControls + 'x'));
+        if (state.safetyFeatures.length) lines.push(sLine('Safety', state.safetyFeatures.join(', ')));
+        if (state.gateColour) lines.push(sLine('Colour', state.gateColour));
+        if (state.frameColour) {
+            let c = 'Frame: ' + state.frameColour;
+            if (state.frameColour === 'Other' && state.frameOtherText) c += ' (' + state.frameOtherText + ')';
+            if (state.infillColour) c += ' / Infill: ' + state.infillColour;
+            lines.push(sLine('Colours', c));
+        }
+        if (state.installation === 'With Installation') lines.push(sLine('Installation', 'Yes'));
+        if (state.fulfilmentMethod === 'Collection') lines.push(sLine('Delivery Method', 'Collection'));
+        else if (state.fulfilmentMethod === 'Collection') lines.push(sLine('Delivery Method', 'Collection'));
+        else if (state.fulfilmentMethod === 'Delivery' && state.deliveryBand) lines.push(sLine('Delivery Method', state.deliveryPostcode));
+
+        const el = document.getElementById('summaryContent');
+        el.innerHTML = lines.length ? lines.join('') : '<div class="config-muted-note">Configure your gate to see the summary.</div>';
+
+        updateBreakdown(p);
+        updateCTAState();
+  }
+    function sLine(l, v) { return `<div class="config-summary-line"><span>${l}</span><strong>${v}</strong></div>`; }
+    function updateBreakdown(p) {
+        const items = [];
+        if (p.basePrice) items.push(['Base Gate', p.basePrice]);
+        if (p.topFinishPrice) items.push(['Top Finish', p.topFinishPrice]);
+        if (p.operationPrice) items.push(['Operation', p.operationPrice]);
+        if (p.entryAccessPrice) items.push(['Entry Access', p.entryAccessPrice]);
+        if (p.exitAccessPrice) items.push(['Exit Access', p.exitAccessPrice]);
+        if (p.remoteControlsPrice) items.push(['Remote Controls', p.remoteControlsPrice]);
+        if (p.safetyFeaturesPrice) items.push(['Safety Features', p.safetyFeaturesPrice]);
+        if (p.installationPrice) items.push(['Installation', p.installationPrice]);
+        if (p.deliveryPrice) items.push(['Delivery', p.deliveryPrice]);
+        if (p.transportSurchargePrice) items.push(['Oversized Transport', p.transportSurchargePrice]);
+        const bd = document.getElementById('priceBreakdown');
+        if (breakdownVisible && items.length) {
+            bd.classList.remove('config-info-hidden');
+            bd.innerHTML = items.map(i => `<div class="config-summary-line"><span>${i[0]}</span><span>£${i[1].toLocaleString()}</span></div>`).join('');
+        } else {
+            bd.classList.add('config-info-hidden');
+        }
+    }
+    function toggleBreakdown() {
+        breakdownVisible = !breakdownVisible;
+        updateBreakdown(calculatePrice());
+    }
+    function animatePrice(id, target) {
+        const el = document.getElementById(id);
+        const curr = parseInt(el.textContent.replace(/[^0-9]/g, '')) || 0;
+        if (curr === target) return;
+        const diff = target - curr;
+        const steps = 15;
+        const inc = diff / steps;
+        let s = 0;
+        const t = setInterval(() => {
+            s++;
+            const v = Math.round(curr + inc * s);
+            el.textContent = '£' + v.toLocaleString();
+            if (s >= steps) { el.textContent = '£' + target.toLocaleString(); clearInterval(t); }
+        }, 18);
+    }
+
+    // ==========================================================
+    // CTA
+    // ==========================================================
+    function updateCTAState() {
+        const v = isValid();
+        document.getElementById('buyNowBtn').disabled = !v;
+        document.getElementById('placeOrderBtn').disabled = !v;
+    }
+    function isValid() {
+        if (!state.gateStyle || !state.gateWidthMm || !state.totalHeightMm || !state.operationType) return false;
+        if (!state.gateSystem) return false;
+        if (state.operationType === 'Manual' && !state.manualLockOption) return false;
+        if (state.operationType === 'Electric' && !state.openerType) return false;
+        if (state.gateStyle === 'Vertical Metal Bars' && !state.gateColour) return false;
+        if (DUAL_COLOUR_STYLES.includes(state.gateStyle) && (!state.frameColour || !state.infillColour)) return false;
+        if (state.fulfilmentMethod === 'Delivery' && (!state.deliveryBand || state.deliveryBand === 'Out of range')) return false;
+        if (state.installation === 'With Installation' && !state.foundationConfirmed) return false;
+        return true;
+    }
+
+    // ==========================================================
+    // STEP DOTS
+    // ==========================================================
+    function updateStepDots() {
+        const dots = document.querySelectorAll('.config-step-dot');
+        const done = [
+            state.gateSystem !== null,
+            state.gateStyle !== null,
+            state.gateWidthMm !== null && state.totalHeightMm !== null,
+            state.operationType !== null && (state.operationType === 'Manual' ? state.manualLockOption !== null : state.openerType !== null),
+            true,
+            state.gateStyle === 'Vertical Metal Bars' ? state.gateColour !== null :
+                DUAL_COLOUR_STYLES.includes(state.gateStyle) ? (state.frameColour !== null && state.infillColour !== null) : false,
+            state.installation !== null && (state.fulfilmentMethod === 'Collection' || state.deliveryBand !== null),
+            true
+        ];
+        const firstIncomplete = done.indexOf(false);
+        dots.forEach((d, i) => {
+            d.classList.remove('active', 'done');
+            if (done[i]) d.classList.add('done');
+            if (i === firstIncomplete) d.classList.add('active');
+        });
+    }
+
+    // ==========================================================
+    // PRODUCT PREVIEW IMAGE
+    // ==========================================================
+    function updatePreviewImage() {
+        const wrap = document.getElementById('gatePreviewImage');
+        if (!wrap) return;
+
+        const cardKey = state.activeCardKey;
+        if (!cardKey || !STYLE_TO_FOLDER[cardKey]) {
+            wrap.innerHTML = '<div class="config-preview-placeholder">Select gate style</div>';
+            return;
+        }
+
+        let colourName = null;
+        if (state.gateStyle === 'Vertical Metal Bars') {
+            colourName = state.gateColour;
+        } else {
+            colourName = state.infillColour;
+        }
+
+        if (!colourName) {
+            wrap.innerHTML = '<div class="config-preview-placeholder">Select infill colour</div>';
+            return;
+        }
+
+        const spikesFolder = (state.topFinish === 'Spikes' || state.topFinish === 'Spear Tops') ? 'with-spikes' : 'no-spikes';
+        const styleFolder = STYLE_TO_FOLDER[cardKey];
+        const colourSlug = COLOUR_TO_SLUG[colourName] || colourName.toLowerCase().replace(/\s+/g, '-');
+        const path = `../images/gates/${spikesFolder}/${styleFolder}/${colourSlug}.webp`;
+
+        wrap.innerHTML = `<img src="${path}" alt="${colourName} ${cardKey}" onerror="this.parentElement.innerHTML='<div class=\\'config-preview-placeholder\\'>Image preview unavailable</div>'">`;
+    }
+
+    // ==========================================================
+    // ORDER HANDLERS
+    // ==========================================================
+    function validateCustomer() {
+        const errors = [];
+        const name = document.getElementById('custName').value.trim();
+        const email = document.getElementById('custEmail').value.trim();
+        const phone = document.getElementById('custPhone').value.trim();
+        ['custName','custEmail','custPhone'].forEach(id => document.getElementById(id).classList.remove('config-field-error'));
+        if (!name) { errors.push('Full name is required.'); document.getElementById('custName').classList.add('config-field-error'); }
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { errors.push('Valid email is required.'); document.getElementById('custEmail').classList.add('config-field-error'); }
+        if (!phone || phone.length < 7) { errors.push('Valid phone number is required.'); document.getElementById('custPhone').classList.add('config-field-error'); }
+        return errors;
+    }
+    function buildPayload(type) {
+        const p = calculatePrice();
+        const wt = calculateWeight();
+        const len = calculateTransportLength();
+        let route = 'Collection';
+        if (state.fulfilmentMethod === 'Delivery') {
+            if (wt && wt > 300) route = 'Direct from Manufacturer';
+            else if (state.deliveryDistanceMiles > 200) route = 'Third-Party Delivery';
+            else route = 'Company Delivery';
+        }
+        const id = 'GT-' + new Date().getFullYear() + '-' + String(Math.floor(Math.random()*999999)).padStart(6,'0');
+        return {
+            orderId: id, orderType: type,
+            status: type === 'buy_now' ? 'pending_payment' : 'submitted',
+            configuration: {
+                ...state,
+                customerVisibleWidthMm: state.gateWidthMm,
+                customerVisibleHeightMm: state.totalHeightMm,
+                billedWidthMm: state.billedWidthMm,
+                billedHeightMm: state.billedHeightMm
+            },
+            pricing: { ...p, currency: 'GBP' },
+            customer: {
+                fullName: document.getElementById('custName').value.trim(),
+                email: document.getElementById('custEmail').value.trim(),
+                phoneNumber: document.getElementById('custPhone').value.trim(),
+                companyName: document.getElementById('custCompany').value.trim() || null,
+                addressLine1: document.getElementById('custAddress').value.trim() || null,
+                city: document.getElementById('custCity').value.trim() || null,
+                postcode: document.getElementById('custPostcode').value.trim() || null,
+                notes: document.getElementById('custNotes').value.trim() || null
+            },
+            internal: {
+                estimatedWeightKg: wt, transportLengthMm: len,
+                fulfilmentRoute: route,
+                requiresManualReview: (wt && wt > 500) || (state.gateWidthMm > 7000),
+                rulesVersion: 'v1.2.0'
+            },
+            createdAt: new Date().toISOString()
+        };
+    }
+    function validateConfig() {
+        const e = [];
+        if (!state.gateSystem) e.push('Please select a gate system (Tracked or Cantilever).');
+        if (!state.gateStyle) e.push('Please select a gate style.');
+        if (!state.gateWidthMm) e.push('Please enter a valid gate width (3.00 – 8.00 m).');
+        if (!state.totalHeightMm) e.push('Please enter a valid total height (1.00 – 2.40 m).');
+        if (!state.operationType) e.push('Please choose manual or electric operation.');
+        if (state.operationType === 'Manual' && !state.manualLockOption) e.push('Please select a manual locking option.');
+        if (state.operationType === 'Electric' && !state.openerType) e.push('Please select an opener type.');
+        if (state.gateStyle === 'Vertical Metal Bars' && !state.gateColour) e.push('Please select a gate colour.');
+        if (DUAL_COLOUR_STYLES.includes(state.gateStyle) && (!state.frameColour || !state.infillColour)) e.push('Please select frame and infill colours.');
+        if (state.fulfilmentMethod === 'Delivery' && (!state.deliveryBand || state.deliveryBand === 'Out of range')) e.push('Please enter a valid delivery postcode.');
+        if (state.installation === 'With Installation' && !state.foundationConfirmed) e.push('Please confirm that groundwork is completed.');
+        return e;
+    }
+   async function handleBuyNow() {
+    const ce = validateConfig();
+    if (ce.length) {
+        showToast(ce[0], 'error');
+        return;
+    }
+    const cu = validateCustomer();
+    if (cu.length) {
+        showToast(cu[0], 'error');
+        document.querySelector('[data-section="6"]').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        return;
+    }
+
+    const btn = document.getElementById('buyNowBtn');
+    const placeBtn = document.getElementById('placeOrderBtn');
+    const originalHtml = btn.innerHTML;
+
+    // Lock UI during request
+    btn.disabled = true;
+    if (placeBtn) placeBtn.disabled = true;
+    btn.innerHTML = '<span class="btn-main">Processing…</span><span class="btn-sub">Please wait</span>';
+
+    try {
+        const payload = buildPayload('buy_now');
+
+        const response = await fetch('/api/create-checkout.php', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+        });
+
+        const data = await response.json();
+
+        if (!data.ok) {
+            // Error from server
+            const msg = data.error || 'Could not start payment. Please try again.';
+            showToast(msg, 'error');
+
+            // Restore button
+            btn.disabled = false;
+            if (placeBtn) placeBtn.disabled = false;
+            btn.innerHTML = originalHtml;
+            return;
+        }
+
+        if (!data.stripeUrl) {
+            showToast('Payment URL missing. Please contact us.', 'error');
+            btn.disabled = false;
+            if (placeBtn) placeBtn.disabled = false;
+            btn.innerHTML = originalHtml;
+            return;
+        }
+
+        // GA4: track begin_checkout
+            pushConfiguratorEvent('begin_checkout', {
+            ...getGateAnalyticsPayload(),
+            checkout_type: 'Stripe',
+            order_id: data.orderId,
+            ecommerce: {
+            currency: 'GBP',
+            value: payload.pricing.totalPrice,
+            items: [{
+            item_id: data.orderId,
+            item_name: payload.configuration.gateSystem + ' — ' + payload.configuration.gateStyle,
+            price: payload.pricing.totalPrice,
+            quantity: 1
+        }]
+    }
+});
+
+        // Redirect to Stripe Checkout
+        showToast('Redirecting to secure payment…', 'success');
+        setTimeout(() => {
+            window.location.href = data.stripeUrl;
+        }, 500);
+
+    } catch (err) {
+        console.error('Buy Now failed:', err);
+        showToast('Could not reach our server. Please check your connection and try again.', 'error');
+        btn.disabled = false;
+        if (placeBtn) placeBtn.disabled = false;
+        btn.innerHTML = originalHtml;
+    }
+}
+    function handlePlaceOrder() {
+        const ce = validateConfig(); if (ce.length) { showToast(ce[0], 'error'); return; }
+        const cu = validateCustomer(); if (cu.length) { showToast(cu[0], 'error'); document.querySelector('[data-section="6"]').scrollIntoView({behavior:'smooth', block:'center'}); return; }
+        const payload = buildPayload('place_order');
+        console.log('Place Order payload:', JSON.stringify(payload, null, 2));
+        showToast('Order submitted — we\'ll be in touch shortly.', 'success');
+    }
+    // ==========================================================
+    // Download PDF Quote — wysyła konfigurację do agenta osobistego
+    // (Telegram → silnik Cantix → oferta PDF + BOM + rysunki na mail
+    // Sebastiana). Klient nie dostaje nic automatycznie. Lead = e-mail
+    // klienta na ofercie. Wymaga pełnej konfiguracji (A) + danych (B).
+    // ==========================================================
+    async function handleGetPdfQuote() {
+        const ce = validateConfig();
+        if (ce.length) {
+            showToast(ce[0], 'error');
+            return;
+        }
+        const cu = validateCustomer();
+        if (cu.length) {
+            showToast(cu[0], 'error');
+            document.querySelector('[data-section="6"]').scrollIntoView({ behavior: 'smooth', block: 'center' });
+            return;
+        }
+
+        const btn = document.getElementById('pdfQuoteBtn');
+        const originalHtml = btn.innerHTML;
+        btn.disabled = true;
+        btn.innerHTML = '<span class="btn-main">Sending…</span><span class="btn-sub">Please wait</span>';
+
+        try {
+            const payload = buildPayload('pdf_quote');
+
+            const response = await fetch('/api/send-to-agent.php', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+            });
+
+            const data = await response.json();
+
+            if (!data.ok) {
+                showToast(data.error || 'Could not send your quote request. Please try again.', 'error');
+                btn.disabled = false;
+                btn.innerHTML = originalHtml;
+                return;
+            }
+
+            pushConfiguratorEvent('generate_lead', {
+                ...getGateAnalyticsPayload(),
+                lead_type: 'pdf_quote',
+                quote_no: data.quoteNo
+            });
+
+            showToast('Quote requested — we\'ll email your PDF shortly.', 'success');
+            btn.innerHTML = '<span class="btn-main">✓ Quote requested</span><span class="btn-sub">Check your inbox soon</span>';
+            // celowo BEZ unlock — zapobiega podwójnej wysyłce
+
+        } catch (err) {
+            console.error('Download PDF Quote failed:', err);
+            showToast('We couldn\'t send your request. Please try WhatsApp or call us, and we\'ll help right away.', 'error');
+            btn.disabled = false;
+            btn.innerHTML = originalHtml;
+        }
+    }
+   // ==========================================================
+    // Get Help With My Gate — sends to the same Make webhook as the
+    // contact form (kontakt to kontakt). Requires only customer
+    // contact details (B); whatever was configured is sent along.
+    // Redirects to the shared /thank-you/ page.
+    // ==========================================================
+    const QUOTE_WEBHOOK = 'https://hook.eu1.make.com/nkw8l8bd9sp7ocoqeu33oou7oedrkf4i';
+
+    async function handleRequestQuote() {
+        // (B) Only contact details required — not the full config.
+        const cu = validateCustomer();
+        if (cu.length) {
+            showToast(cu[0], 'error');
+            document.querySelector('[data-section="6"]').scrollIntoView({ behavior: 'smooth', block: 'center' });
+            return;
+        }
+
+        const btn = document.getElementById('requestQuoteBtn');
+        const originalHtml = btn.innerHTML;
+        btn.disabled = true;
+        btn.innerHTML = '<span class="btn-main">Sending…</span><span class="btn-sub">Please wait</span>';
+
+        try {
+            const payload = buildPayload('request_quote');
+            const cfg = payload.configuration;
+
+            // Human-readable summary of whatever was configured so far
+            const summaryParts = [];
+            if (cfg.gateSystem)    summaryParts.push('System: ' + cfg.gateSystem);
+            if (cfg.gateStyle)     summaryParts.push('Style: ' + cfg.gateStyle);
+            if (cfg.gateWidthMm)   summaryParts.push('Width: ' + (cfg.gateWidthMm/1000).toFixed(2) + ' m');
+            if (cfg.totalHeightMm) summaryParts.push('Height: ' + (cfg.totalHeightMm/1000).toFixed(2) + ' m');
+            if (cfg.topFinish && cfg.topFinish !== 'Plain Top') summaryParts.push('Top: ' + cfg.topFinish);
+            if (cfg.operationType) summaryParts.push('Operation: ' + cfg.operationType);
+            if (cfg.openerType)    summaryParts.push('Opener: ' + cfg.openerType);
+            if (cfg.gateColour)    summaryParts.push('Colour: ' + cfg.gateColour);
+            if (cfg.frameColour)   summaryParts.push('Frame: ' + cfg.frameColour + (cfg.frameOtherText ? ' (' + cfg.frameOtherText + ')' : ''));
+            if (cfg.infillColour)  summaryParts.push('Infill: ' + cfg.infillColour);
+            if (cfg.fulfilmentMethod) summaryParts.push('Fulfilment: ' + cfg.fulfilmentMethod);
+            if (cfg.deliveryBand)  summaryParts.push('Delivery: ' + cfg.deliveryBand);
+            if (cfg.installation === 'With Installation') summaryParts.push('Installation: Yes');
+            const configSummary = summaryParts.join(' | ') || 'No configuration selected yet';
+
+            // Map to the field names the Make webhook already expects
+            const formData = new FormData();
+            formData.append('fullName',     payload.customer.fullName);
+            formData.append('phone',        payload.customer.phoneNumber);
+            formData.append('email',        payload.customer.email);
+            formData.append('postcode',     payload.customer.postcode || '');
+            formData.append('gateType',     cfg.gateStyle || 'Sliding Gate (not specified)');
+            formData.append('widthM',       cfg.gateWidthMm ? (cfg.gateWidthMm/1000).toFixed(2) : '');
+            formData.append('heightM',      cfg.totalHeightMm ? (cfg.totalHeightMm/1000).toFixed(2) : '');
+            formData.append('installation', cfg.installation || '');
+            formData.append('message',      payload.customer.notes || '');
+
+            // Extra context (Make can use or ignore these)
+            formData.append('orderId',        payload.orderId);
+            formData.append('estimatedPrice', payload.pricing.totalPrice ? '£' + payload.pricing.totalPrice.toLocaleString() : '');
+            formData.append('company',        payload.customer.companyName || '');
+            formData.append('addressLine1',   payload.customer.addressLine1 || '');
+            formData.append('city',           payload.customer.city || '');
+            formData.append('configSummary',  configSummary);
+            formData.append('fullConfig',     JSON.stringify(payload));
+
+            // Meta — same as the contact form
+            formData.append('source', 'msgates');
+            formData.append('form_type', 'contact_form');
+            formData.append('submittedAt', new Date().toISOString());
+            formData.append('pageUrl', window.location.href);
+            formData.append('referrer', document.referrer || '');
+
+            const response = await fetch(QUOTE_WEBHOOK, {
+                method: 'POST',
+                body: formData
+            });
+
+            if (!response.ok) throw new Error('Webhook responded with ' + response.status);
+
+            // GA4 lead event before redirect — lead_type distinguishes quote vs contact
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({
+                event: 'generate_lead',
+                lead_type: 'quote',
+                form_id: 'configuratorQuote'
+            });
+
+            // Redirect to the shared thank-you page (same as the contact form)
+            const firstName = encodeURIComponent((payload.customer.fullName || '').split(' ')[0] || '');
+            window.location.href = '/thank-you/?source=contact' + (firstName ? '&name=' + firstName : '');
+
+        } catch (err) {
+            console.error('Get Help With My Gate failed:', err);
+            showToast('We couldn\'t send your request. Please try WhatsApp or call us, and we\'ll help right away.', 'error');
+            btn.disabled = false;
+            btn.innerHTML = originalHtml;
+        }
+        }
+    
+
+    // ==========================================================
+    // HELPERS
+    // ==========================================================
+    function clearSelection(id) { document.querySelectorAll(`#${id} .config-option`).forEach(c => c.classList.remove('selected')); }
+    function clearChecked(id) { document.querySelectorAll(`#${id} .config-check`).forEach(c => c.classList.remove('checked')); }
+    function showToast(msg, type) {
+        const c = document.getElementById('toastContainer');
+        const t = document.createElement('div');
+        t.className = 'config-toast config-toast-' + type;
+        t.textContent = msg;
+        c.appendChild(t);
+        setTimeout(() => t.remove(), 4000);
+    }
+</script>
+<script src="/cookie-consent.js" defer></script>
+</body>
+</html>
